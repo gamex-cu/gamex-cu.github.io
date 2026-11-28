@@ -1,5 +1,5 @@
 GAMEX1
-V	352
+V	353
 F	28 nov 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
@@ -10331,6 +10331,7 @@ J	0	Paranormal Activity: The Lost Soul
 J	0	Pavlov Shack
 J	0	Pets & Stuff
 J	0	Phantom: Covert Ops
+J	0	Pirates VR: Jolly Roger
 J	0	Pistol Whip
 J	0	Police Car Chase - Car Racing Simulator - Car Driving
 J	0	PowerWash Simulator VR
@@ -10398,6 +10399,8 @@ J	0	The Fractured Room
 J	0	The Pirate: Republic of Nassau
 J	0	The Smurfs - Flower Defense
 J	0	The Tale of Onogoro
+J	0	The Thrill of the Fight
+J	0	The Thrill of the Fight 2
 J	0	The Walking Dead: Saints & Sinners
 J	0	The Walking Dead: Saints & Sinners - Chapter 2: Retribution
 J	0	The Wizards
@@ -10430,6 +10433,7 @@ J	0	VR Horror Stories
 J	0	VR Sashimi Tanpopo
 J	0	VRacer Hoverbike
 J	0	Walk the Plank
+J	0	Walkabout Mini Golf
 J	0	Wanderer: The Fragments of Fate
 J	0	War of Wizards
 J	0	Wardwell House
