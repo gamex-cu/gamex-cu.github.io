@@ -1,5 +1,5 @@
 GAMEX1
-V	348
+V	349
 F	28 nov 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
@@ -5918,6 +5918,7 @@ J	0	Granblue Fantasy Versus: Rising
 J	0	Granblue Fantasy: Relink
 J	0	Grand Theft Auto III – The Definitive Edition
 J	0	Grand Theft Auto V
+J	0	Grand Theft Auto VI
 J	0	Grand Theft Auto: San Andreas – The Definitive Edition
 J	0	Grand Theft Auto: Vice City – The Definitive Edition
 J	0	Graven
