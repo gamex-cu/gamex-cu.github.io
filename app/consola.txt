@@ -1,5 +1,5 @@
 GAMEX1
-V	350
+V	351
 F	28 nov 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
@@ -10288,6 +10288,7 @@ J	0	I Am Security
 J	0	I Expect You to Die
 J	0	I Expect You To Die 2: The Spy and the Liar
 J	0	I Expect You To Die 3: Cog in the Machine
+J	0	In Death: Siege of Heaven
 J	0	Into the Radius
 J	0	Into The Radius 2
 J	0	IRONSTRIKE
