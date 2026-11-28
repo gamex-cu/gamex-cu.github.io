@@ -1,5 +1,5 @@
 GAMEX1
-V	346
+V	347
 F	28 nov 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
@@ -10218,6 +10218,7 @@ J	0	Containment Initiative: Recon
 J	0	Contractors
 J	0	Crazy Croquet
 J	0	Creed: Rise to Glory - Championship Edition
+J	0	Crisis Brigade 2 reloaded
 J	0	Dinosaur Prehistoric Hunter VR
 J	32	Doom3Quest
 J	0	Dragon Fist: VR Kung Fu
