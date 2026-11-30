@@ -1,6 +1,6 @@
 GAMEX1
-V	354
-F	28 nov 2026
+V	355
+F	30 nov 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -2176,7 +2176,8 @@ J	0	Mantis Burn Racing
 J	0	Maquette
 J	0	Marble Land
 J	0	Marine Sharpshooter 3 Hungarian Classic ISO-RAiN
-J	0	Mario Kart 8
+J	32	Mario Kart 8 Deluxe
+J	32	Mario Kart World
 J	0	Mark of the Ninja: Remastered
 J	0	Mars 2030
 J	0	Mars Attracts
@@ -3716,7 +3717,7 @@ J	0	The Legend of Heroes: Trails of Cold Steel
 J	0	The Legend of Heroes: Trails of Cold Steel II
 J	0	The Legend of Heroes: Trails of Cold Steel IV
 J	0	The Legend of Kyrandia Trilogy
-J	0	The Legend of Zelda Breath of the Wild
+J	32	The Legend of Zelda Breath of the Wild
 J	32	The Legend of Zelda: Link's Awakening
 J	32	The Legend of Zelda: Ocarina of Time
 J	32	The Legend of Zelda: Tears of the Kingdom
