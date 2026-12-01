@@ -1,13 +1,13 @@
-# Game Pass – revisión del 2026-11-24
+# Game Pass – revisión del 2026-12-01
 
-Total: 607 juegos (antes 606).
+Total: 602 juegos (antes 607).
 
-## Entraron (1)
-- Sniper Ghost Warrior Contracts 2
+## Entraron (3)
+- Arkheron (Game Preview)
+- Hela: of Mice & Magic
+- The Outlast Trials
 
-## Salieron (0)
-
-## Se van pronto (8)
+## Salieron (8)
 - Aliens: Dark Descent
 - Banishers: Ghosts of New Eden
 - DreamWorks Gabby's Dollhouse: Ready to Party
@@ -17,5 +17,9 @@ Total: 607 juegos (antes 606).
 - Star Trucker
 - Totally Reliable Delivery Service
 
-## Por revisar si son solo online (0)
+## Se van pronto (0)
+
+## Por revisar si son solo online (2)
+- Arkheron (Game Preview)
+- The Outlast Trials
 

@@ -1,12 +1,13 @@
 {
- "fecha": "2026-11-24",
- "total": 607,
- "antes": 606,
+ "fecha": "2026-12-01",
+ "total": 602,
+ "antes": 607,
  "entraron": [
-  "Sniper Ghost Warrior Contracts 2"
+  "Arkheron (Game Preview)",
+  "Hela: of Mice & Magic",
+  "The Outlast Trials"
  ],
- "salieron": [],
- "saliendo": [
+ "salieron": [
   "Aliens: Dark Descent",
   "Banishers: Ghosts of New Eden",
   "DreamWorks Gabby's Dollhouse: Ready to Party",
@@ -16,6 +17,10 @@
   "Star Trucker",
   "Totally Reliable Delivery Service"
  ],
- "revisar": [],
- "saliendo_cambio": false
+ "saliendo": [],
+ "revisar": [
+  "Arkheron (Game Preview)",
+  "The Outlast Trials"
+ ],
+ "saliendo_cambio": true
 }

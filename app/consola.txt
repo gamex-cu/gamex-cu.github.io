@@ -1,6 +1,6 @@
 GAMEX1
-V	356
-F	30 nov 2026
+V	357
+F	1 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -6544,7 +6544,6 @@ J	0	Age of Empires IV: Anniversary Edition
 J	2	Age of Mythology: Retold
 J	3	Albion Online
 J	4	Alice: Madness Returns
-J	0	Aliens: Dark Descent
 J	0	Among Us
 J	2	Aniimo
 J	2	Anno 1800
@@ -6552,6 +6551,7 @@ J	0	Anno: Mutationem
 J	2	Aphelion
 J	2	ARK: Survival Ascended
 J	0	ARK: Ultimate Survivor Edition
+J	3	Arkheron (Game Preview)
 J	4	Army of Two
 J	0	As Dusk Falls
 J	2	Ascend to ZERO
@@ -6575,7 +6575,6 @@ J	2	Avowed
 J	0	Balatro
 J	0	Baldur's Gate and Baldur's Gate II: Enhanced Editions
 J	2	BALL x PIT
-J	2	Banishers: Ghosts of New Eden
 J	4	Banjo-Kazooie
 J	132	Banjo-Kazooie: Nuts & Bolts
 J	4	Banjo-Tooie
@@ -6688,7 +6687,6 @@ J	4	Dragon Age 2
 J	0	Dragon Age: Inquisition
 J	4	Dragon Age: Origins
 J	2	Dragon Age: The Veilguard
-J	0	DreamWorks Gabby's Dollhouse: Ready to Party
 J	0	Dredge
 J	2	Drop Duchy - Complete Edition
 J	3	Dune: Awakening
@@ -6761,7 +6759,6 @@ J	2	Gears of War: E-Day
 J	132	Gears of War: Judgment
 J	2	Gears of War: Reloaded
 J	1	Gears Tactics
-J	0	Generation Zero
 J	0	Genesis Noir
 J	3	Genshin Impact
 J	2	Ghostwire: Tokyo
@@ -6785,6 +6782,7 @@ J	2	Halo: Campaign Evolved
 J	0	Halo: Spartan Assault
 J	0	Halo: The Master Chief Collection
 J	4	Heavy Weapon
+J	2	Hela: of Mice & Magic
 J	2	Hell is Us
 J	2	Hellblade II: Senua's Saga
 J	0	Hellblade: Senua's Sacrifice
@@ -6818,7 +6816,6 @@ J	0	Kabuto Park
 J	132	Kameo
 J	2	Keeper
 J	2	Kernel Hearts
-J	2	KILL IT WITH FIRE! 2
 J	0	Killer Instinct 2 Classic
 J	0	Killer Instinct Classic
 J	0	Killer Instinct: Anniversary Edition
@@ -6871,7 +6868,6 @@ J	2	Moonlighter 2: The Endless Vault
 J	2	Mortal Kombat 1
 J	2	Motorslice
 J	0	Mouthwashing
-J	0	Moving Out 2
 J	0	My Friend Peppa Pig
 J	2	MySims
 J	2	MySims Kingdom
@@ -6990,7 +6986,6 @@ J	0	SpongeBob SquarePants: The Patrick Star Game
 J	0	Spyro Reignited Trilogy
 J	4	SSX
 J	4	Stacking
-J	2	Star Trucker
 J	0	STAR WARS Battlefront
 J	0	STAR WARS Battlefront II
 J	0	STAR WARS Jedi: Fallen Order
@@ -7043,6 +7038,7 @@ J	0	The Long Dark
 J	0	The Outer Worlds
 J	2	The Outer Worlds 2
 J	2	The Outer Worlds: Spacer's Choice Edition
+J	1	The Outlast Trials
 J	2	The Planet Crafter
 J	2	The Rogue Prince of Persia
 J	2	The Royal Writ
@@ -7070,7 +7066,6 @@ J	1	Tom Clancy's The Division 2
 J	0	Tony Hawk's Pro Skater 3 + 4
 J	0	Torment: Tides of Numenera
 J	0	Totally Accurate Battle Simulator
-J	0	Totally Reliable Delivery Service
 J	2	Towerborne
 J	0	Trackmania Turbo
 J	0	Trailmakers
