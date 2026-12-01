@@ -1,5 +1,5 @@
 GAMEX1
-V	357
+V	358
 F	1 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
@@ -6530,7 +6530,7 @@ J	0	Zorro: The Chronicles
 C	PlayStation Plus	PlayStation Plus	f5c400	ffd84d
 J	0	Amnesia: The Bunker (PS4)
 J	0	Dragon Ball Xenoverse 2 (PS4 y PS5)
-J	0	Tony Hawk’s Pro Skater 3+4 (PS5)
+J	0	Tony Hawk’s Pro Skater 3+4 (PS4 y PS5)
 C	Xbox Game Pass	Xbox Game Pass	107c10	7fdc7f
 J	1	33 Immortals
 J	0	A Game About Digging A Hole
