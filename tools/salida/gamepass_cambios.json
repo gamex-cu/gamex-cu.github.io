@@ -1,26 +1,21 @@
 {
- "fecha": "2026-12-01",
- "total": 602,
- "antes": 607,
+ "fecha": "2026-12-06",
+ "total": 605,
+ "antes": 602,
  "entraron": [
-  "Arkheron (Game Preview)",
-  "Hela: of Mice & Magic",
-  "The Outlast Trials"
+  "ARC Raiders",
+  "FreeStyle Football 2",
+  "A Game About Digging A Hole Together"
  ],
- "salieron": [
-  "Aliens: Dark Descent",
-  "Banishers: Ghosts of New Eden",
-  "DreamWorks Gabby's Dollhouse: Ready to Party",
-  "Generation Zero",
-  "KILL IT WITH FIRE! 2",
-  "Moving Out 2",
-  "Star Trucker",
-  "Totally Reliable Delivery Service"
+ "salieron": [],
+ "saliendo": [
+  "Clone Drone in the Danger Zone",
+  "For The King II",
+  "A Game About Digging A Hole",
+  "Lost Records: Bloom & Rage",
+  "Monster Sanctuary",
+  "Symphonia 𝄞"
  ],
- "saliendo": [],
- "revisar": [
-  "Arkheron (Game Preview)",
-  "The Outlast Trials"
- ],
+ "revisar": [],
  "saliendo_cambio": true
 }

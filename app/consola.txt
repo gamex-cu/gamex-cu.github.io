@@ -1,6 +1,6 @@
 GAMEX1
-V	358
-F	1 dic 2026
+V	359
+F	6 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -6534,6 +6534,7 @@ J	0	Tony Hawk’s Pro Skater 3+4 (PS4 y PS5)
 C	Xbox Game Pass	Xbox Game Pass	107c10	7fdc7f
 J	1	33 Immortals
 J	0	A Game About Digging A Hole
+J	2	A Game About Digging A Hole Together
 J	0	A Way Out
 J	2	Abiotic Factor
 J	2	Absolum
@@ -6549,6 +6550,7 @@ J	2	Aniimo
 J	2	Anno 1800
 J	0	Anno: Mutationem
 J	2	Aphelion
+J	3	ARC Raiders
 J	2	ARK: Survival Ascended
 J	0	ARK: Ultimate Survivor Edition
 J	3	Arkheron (Game Preview)
@@ -6747,6 +6749,7 @@ J	0	Forza Horizon 5
 J	2	Forza Horizon 6
 J	3	Forza Motorsport
 J	3	FragPunk
+J	2	FreeStyle Football 2
 J	2	Frog Sqwad
 J	128	Fuzion Frenzy
 J	0	Gang Beasts
