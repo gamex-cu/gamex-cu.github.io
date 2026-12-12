@@ -343,6 +343,14 @@ for _c,_b in [('PS4','ps4'),('PS5','ps5'),('PC','pc'),('Meta Quest','meta_quest'
         _g=json.load(open(_fp,encoding='utf-8'));_ok=set(data.get(_c,[]))
         for _n,_v in _g.items():
             if _n in _ok and _v: GEN[_c+'|'+_n]=_v
+JUG={}
+for _c,_b in [('PS4','ps4'),('PS5','ps5'),('PC','pc'),('Meta Quest','meta_quest'),('Switch','switch'),('Xbox Game Pass','gamepass'),('Xbox pago','xbox_pago')]:
+    _fp=D+'jugadores_'+_b+'.json'
+    if os.path.exists(_fp):
+        _ok=set(data.get(_c,[]))
+        for _n,_v in json.load(open(_fp,encoding='utf-8')).items():
+            if _n in _ok and _v: JUG[_c+'|'+_n]=[x for x in _v if x!='on']
+js=js.replace('__JUG__',json.dumps(JUG,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
 js=js.replace('__GEN__',json.dumps(GEN,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
 page=head+js.replace('__DATA__',json.dumps(data,ensure_ascii=False).replace('</','<\\/')).replace('__EXCL__',json.dumps([c+'|'+n for c,l in EXC.items() for n in l],ensure_ascii=False).replace('</','<\\/')).replace('__PORT__',json.dumps(['Switch|'+n for n in SWE.get('port',[])]+['Meta Quest|'+n for n in MQE.get('port',[])]+['PC|'+n for n in PCE.get('port',[])],ensure_ascii=False)).replace('__EMU__',json.dumps(['Switch|'+n for n in SWE.get('emulador',[])],ensure_ascii=False)).replace('__HYPER__',json.dumps(['PC|'+n for n in PCE.get('hypervisor',[])],ensure_ascii=False)).replace('__CUSTOM__',json.dumps([{'id':f['id'],'l':f['nombre'],'c':f['color'],'k':[k for k in f.get('juegos',[]) if k.split('|',1)[0] in data and k.split('|',1)[1] in set(data[k.split('|',1)[0]])]} for f in (TI.get('filtros') or []) if f.get('id') and f.get('nombre')],ensure_ascii=False).replace('</','<\\/')).replace('__VR__',json.dumps(ET['vr'],ensure_ascii=False)).replace('__VRO__',json.dumps(ET['vr_opcional'],ensure_ascii=False)).replace('__X360__',json.dumps(['Xbox Game Pass|'+n for n in GP['x360']]+['Xbox pago|'+n for n in XP.get('x360',[])],ensure_ascii=False)).replace('__XOG__',json.dumps(['Xbox Game Pass|'+n for n in GP['xog']]+['Xbox pago|'+n for n in XP.get('xog',[])],ensure_ascii=False)).replace('__SALIENDO__',json.dumps(['Xbox Game Pass|'+n for n in GP.get('saliendo',[])],ensure_ascii=False).replace('</','<\\/')).replace('__NUEVO__',json.dumps(NUEVO,ensure_ascii=False).replace('</','<\\/')).replace('__ONLINE__',json.dumps(online,ensure_ascii=False)).replace('__SERIES__',json.dumps(series,ensure_ascii=False).replace('</','<\\/'))
 art=page.replace('mark{',DCSS+'mark{',1)
