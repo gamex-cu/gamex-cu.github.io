@@ -1,11 +1,14 @@
 {
- "fecha": "2026-12-06",
- "total": 605,
- "antes": 602,
+ "fecha": "2026-12-12",
+ "total": 611,
+ "antes": 605,
  "entraron": [
-  "ARC Raiders",
-  "FreeStyle Football 2",
-  "A Game About Digging A Hole Together"
+  "BioShock 2: Legacy Edition",
+  "BioShock Infinite: Legacy Edition",
+  "BioShock: Legacy Edition",
+  "The Grinch 2: Saving Christmas",
+  "The Precinct",
+  "Schedule I (Game Preview)"
  ],
  "salieron": [],
  "saliendo": [
@@ -17,5 +20,5 @@
   "Symphonia 𝄞"
  ],
  "revisar": [],
- "saliendo_cambio": true
+ "saliendo_cambio": false
 }

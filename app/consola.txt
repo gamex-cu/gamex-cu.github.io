@@ -1,6 +1,6 @@
 GAMEX1
-V	359
-F	6 dic 2026
+V	360
+F	12 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -6595,6 +6595,9 @@ J	0	Beatdown City Survivors
 J	4	Bejeweled 2
 J	4	Bejeweled 3
 J	0	Ben 10: Power Trip
+J	0	BioShock 2: Legacy Edition
+J	0	BioShock Infinite: Legacy Edition
+J	0	BioShock: Legacy Edition
 J	0	BLACK
 J	2	Black Jacket
 J	2	BlazBlue Entropy Effect X
@@ -6963,6 +6966,7 @@ J	2	RuneScape: Dragonwilds
 J	0	Rush: A DisneyPixar Adventure
 J	2	RV There Yet?
 J	0	Ryse: Legendary Edition
+J	2	Schedule I (Game Preview)
 J	2	Scramble Knights Online (Game Preview)
 J	128	ScreamRide
 J	0	Sea of Solitude
@@ -7036,6 +7040,7 @@ J	0	The Evil Within
 J	0	The Evil Within 2
 J	3	The Finals
 J	1	The First Descendant
+J	2	The Grinch 2: Saving Christmas
 J	0	The Gunk
 J	0	The Long Dark
 J	0	The Outer Worlds
@@ -7043,6 +7048,7 @@ J	2	The Outer Worlds 2
 J	2	The Outer Worlds: Spacer's Choice Edition
 J	1	The Outlast Trials
 J	2	The Planet Crafter
+J	2	The Precinct
 J	2	The Rogue Prince of Persia
 J	2	The Royal Writ
 J	0	The Settlers: New Allies

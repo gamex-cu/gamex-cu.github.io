@@ -1,11 +1,14 @@
-# Game Pass – revisión del 2026-12-06
+# Game Pass – revisión del 2026-12-12
 
-Total: 605 juegos (antes 602).
+Total: 611 juegos (antes 605).
 
-## Entraron (3)
-- ARC Raiders
-- FreeStyle Football 2
-- A Game About Digging A Hole Together
+## Entraron (6)
+- BioShock 2: Legacy Edition
+- BioShock Infinite: Legacy Edition
+- BioShock: Legacy Edition
+- The Grinch 2: Saving Christmas
+- The Precinct
+- Schedule I (Game Preview)
 
 ## Salieron (0)
 
