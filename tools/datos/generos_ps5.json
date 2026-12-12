@@ -3385,5 +3385,80 @@
 ],
 "Trackmania": [
 "car"
+],
+"Anglerfish": [
+"te",
+"av"
+],
+"Crimson Spires": [
+"av",
+"te"
+],
+"Duskfade": [
+"pla",
+"ac"
+],
+"Saborus": [
+"te",
+"puz"
+],
+"The Sinking Forest": [
+"te",
+"av"
+],
+"Harmony's Odyssey": [
+"puz",
+"fam"
+],
+"Curved Space": [
+"sh"
+],
+"Evotinction": [
+"ac"
+],
+"Selfloss": [
+"av",
+"rpg"
+],
+"HappyFunland": [
+"te"
+],
+"Arcade Game Zone": [
+"fam"
+],
+"Finding Frankie": [
+"te",
+"pla"
+],
+"Darwin's Paradox!": [
+"pla",
+"av",
+"puz"
+],
+"Death or Treat": [
+"ac",
+"pla"
+],
+"Do Not Open": [
+"te",
+"puz"
+],
+"Captain Blood": [
+"ac"
+],
+"Atari 50: The Anniversary Celebration": [
+"fam"
+],
+"The Matrix Awakens: An Unreal Engine 5 Experience": [
+"ac",
+"sh",
+"car"
+],
+"Abandoned Realtime Trailers Demo": [
+"sh",
+"te"
+],
+"AAA Dynamic Scenes": [
+"ac"
 ]
 }
