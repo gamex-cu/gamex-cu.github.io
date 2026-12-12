@@ -1,0 +1,923 @@
+{
+"Arcade Paradise VR": [
+"sim"
+],
+"Arizona Sunshine 2": [
+"sh",
+"te"
+],
+"Arizona Sunshine Remake": [
+"sh",
+"te"
+],
+"Beat Saber": [
+"mus"
+],
+"Call of the Sea VR": [
+"av",
+"puz"
+],
+"Drums Rock": [
+"mus"
+],
+"Five Nights at Freddy's: Help Wanted 2": [
+"te"
+],
+"GRID Legends": [
+"car"
+],
+"Human Fall Flat VR": [
+"puz",
+"fam"
+],
+"LEGO Bricktales": [
+"puz",
+"fam"
+],
+"MADiSON": [
+"te"
+],
+"Metro Awakening": [
+"sh",
+"te"
+],
+"Pistol Whip": [
+"mus",
+"sh"
+],
+"PowerWash Simulator VR": [
+"sim"
+],
+"Red Matter": [
+"av",
+"puz"
+],
+"Sid Meier's Civilization VII - VR": [
+"est"
+],
+"Smalland: Survive the Wilds VR": [
+"sv"
+],
+"Star Wars: Tales from the Galaxy's Edge": [
+"sh"
+],
+"Tetris Effect: Connected": [
+"puz",
+"mus"
+],
+"The 7th Guest VR": [
+"puz",
+"te"
+],
+"The Tale of Onogoro": [
+"av"
+],
+"The Walking Dead: Saints & Sinners": [
+"sh",
+"te"
+],
+"The Walking Dead: Saints & Sinners - Chapter 2: Retribution": [
+"sh",
+"te"
+],
+"Ultrawings 2": [
+"sim"
+],
+"Acron: Attack of the Squirrels!": [
+"ac",
+"est"
+],
+"Aerosurfer": [
+"car",
+"ac"
+],
+"Aim Assault": [
+"sh"
+],
+"Alien: Rogue Incursion": [
+"te",
+"sh"
+],
+"All In One Sports VR": [
+"dep"
+],
+"All In One Summer Sports VR": [
+"dep"
+],
+"Angry Birds VR: Isle of Pigs": [
+"puz",
+"fam"
+],
+"Arashi: Castles of Sin - Final Cut": [
+"ac",
+"av"
+],
+"Arizona Sunshine": [
+"sh",
+"sv"
+],
+"Asgard's Wrath 2": [
+"rpg",
+"ac"
+],
+"Assassin's Creed Nexus VR": [
+"ac",
+"av"
+],
+"Attack on Titan VR: Unbreakable": [
+"ac"
+],
+"AVICII Invector: Encore Edition": [
+"mus"
+],
+"BARTENDER": [
+"sim"
+],
+"Basket VR": [
+"dep"
+],
+"Batman: Arkham Shadow": [
+"ac",
+"av"
+],
+"Battle Talent": [
+"ac"
+],
+"BattleGlide": [
+"ac"
+],
+"Be Fit & Mindful": [
+"sim"
+],
+"BEATABLE": [
+"mus"
+],
+"Beyond Blue After the Storm": [
+"av",
+"sim"
+],
+"Blade & Sorcery: Nomad": [
+"ac"
+],
+"Blair Witch: Oculus Quest Edition": [
+"te",
+"av"
+],
+"BONELAB": [
+"ac",
+"sh"
+],
+"Border Patrol: Checkpoint Control": [
+"sim"
+],
+"BOW MAN": [
+"ac"
+],
+"Boxing Trainer": [
+"dep"
+],
+"Breachers": [
+"sh"
+],
+"BRINK Traveler": [
+"av",
+"sim"
+],
+"Bullet Master Run": [
+"sh"
+],
+"Bulletstorm VR": [
+"sh"
+],
+"By Grit Alone": [
+"ac"
+],
+"Candy Puzzle": [
+"puz"
+],
+"Car Mechanic Simulator": [
+"sim"
+],
+"Car Parking Simulator": [
+"sim",
+"car"
+],
+"Cat Cafe": [
+"sim",
+"fam"
+],
+"Chernobyl Again": [
+"te",
+"av"
+],
+"Cities: VR": [
+"est",
+"sim"
+],
+"City Avenger": [
+"sh"
+],
+"Click Clack Mixed Reality": [
+"puz"
+],
+"CoasterMania": [
+"sim"
+],
+"Containment Initiative: Recon": [
+"sh"
+],
+"Contractors": [
+"sh"
+],
+"Crazy Croquet": [
+"dep",
+"fam"
+],
+"Creed: Rise to Glory - Championship Edition": [
+"dep"
+],
+"Dinosaur Prehistoric Hunter VR": [
+"sh"
+],
+"Doom3Quest": [
+"sh",
+"te"
+],
+"Dragon Fist: VR Kung Fu": [
+"ac"
+],
+"Dreadhalls": [
+"te"
+],
+"Drop Dead: Dual Strike Edition": [
+"sh"
+],
+"Drop Dead: The Cabin": [
+"te",
+"sh"
+],
+"Dungeons Of Eternity": [
+"rpg",
+"ac"
+],
+"Electrician Simulator VR": [
+"sim"
+],
+"Ember Souls": [
+"ac",
+"rpg"
+],
+"Epic Roller Coasters": [
+"sim"
+],
+"Epyka": [
+"ac"
+],
+"Escape from Bunker": [
+"te",
+"puz"
+],
+"Escape!": [
+"puz"
+],
+"Esper": [
+"puz"
+],
+"Esper 2": [
+"puz"
+],
+"Espire 2: Stealth Operatives": [
+"ac",
+"sh"
+],
+"Fake or Not": [
+"puz"
+],
+"Farming Simulator VR": [
+"sim"
+],
+"Fear Dead House": [
+"te"
+],
+"Fitness Fables": [
+"sim",
+"fam"
+],
+"Five Nights at Freddy's - The Virtual Nightmare": [
+"te"
+],
+"Five Nights at Freddy's: Help Wanted": [
+"te"
+],
+"Five Nights: No Escape": [
+"te"
+],
+"FlyVRX - Flight Trainer": [
+"sim"
+],
+"FlyVRX - Military Gunship Helicopter War": [
+"sim",
+"sh"
+],
+"Food Flinger": [
+"fam"
+],
+"Fracked": [
+"sh"
+],
+"Fruit Ninja": [
+"fam"
+],
+"Fruit Ninja 2": [
+"fam"
+],
+"FTD: Find the Difference": [
+"puz"
+],
+"Galaxy Kart": [
+"car"
+],
+"Game Dev Simulator": [
+"sim"
+],
+"Game Night": [
+"fam"
+],
+"Garden of the Sea": [
+"av",
+"sim"
+],
+"Ghost Giant": [
+"av",
+"puz"
+],
+"Ghostbusters: Rise of the Ghost Lord": [
+"sh"
+],
+"GORN": [
+"ac"
+],
+"GORN 2": [
+"ac"
+],
+"Green Hell VR": [
+"sv"
+],
+"Grimlord": [
+"ac",
+"te"
+],
+"Guardian of Realms": [
+"ac",
+"rpg"
+],
+"Guided Meditation VR": [
+"sim"
+],
+"Gun World VR": [
+"sh"
+],
+"HALLO EINSTEIN": [
+"fam"
+],
+"Hello Neighbor: Search and Rescue": [
+"av",
+"puz"
+],
+"Hellsweeper VR": [
+"ac"
+],
+"Heroes of Flatlandia VR": [
+"est"
+],
+"HITMAN 3 VR: Reloaded": [
+"sh",
+"av"
+],
+"Home Invasion": [
+"te"
+],
+"Homeworld: Vast Reaches": [
+"est"
+],
+"Horror Hospital: The Escape Game": [
+"te",
+"puz"
+],
+"Horror Nights Story": [
+"te"
+],
+"House Defender": [
+"est"
+],
+"House of the Butcher": [
+"te"
+],
+"HouseFlipper VR": [
+"sim"
+],
+"HUMANITY": [
+"puz"
+],
+"Humpty Dumpty Pooh": [
+"fam"
+],
+"Hypnosis Reveries": [
+"sim"
+],
+"I Am Cat": [
+"sim",
+"fam"
+],
+"I Am Chicken": [
+"sim",
+"fam"
+],
+"I Am Security": [
+"sim"
+],
+"I Expect You to Die": [
+"puz",
+"av"
+],
+"I Expect You To Die 2: The Spy and the Liar": [
+"puz",
+"av"
+],
+"I Expect You To Die 3: Cog in the Machine": [
+"puz",
+"av"
+],
+"Into the Radius": [
+"sv",
+"sh"
+],
+"Into The Radius 2": [
+"sv",
+"sh"
+],
+"IRONSTRIKE": [
+"sh"
+],
+"Job Simulator": [
+"sim",
+"fam"
+],
+"Journey to Foundation": [
+"av"
+],
+"Journey to the East": [
+"av",
+"ac"
+],
+"Jurassic World Aftermath Collection": [
+"ac",
+"sv"
+],
+"Keep Talking and Nobody Explodes": [
+"puz",
+"fam"
+],
+"Labyrinth Trap": [
+"puz"
+],
+"Last Stand": [
+"sh"
+],
+"Legendary Tales": [
+"rpg",
+"ac"
+],
+"LES MILLS XR DANCE": [
+"mus"
+],
+"Lies Beneath": [
+"te",
+"ac"
+],
+"LIMINAL": [
+"puz"
+],
+"Lucky Fish Bread": [
+"sim"
+],
+"Lucky's Tale": [
+"pla",
+"fam"
+],
+"Marvel's Deadpool VR": [
+"ac"
+],
+"Marvel's Iron Man VR": [
+"ac"
+],
+"Maskmaker": [
+"puz",
+"av"
+],
+"Medal of Honor: Above and Beyond": [
+"sh"
+],
+"Medieval Dynasty: New Settlement": [
+"sim",
+"sv"
+],
+"Men in Black: Most Wanted": [
+"sh"
+],
+"Midnights Silent Witness": [
+"te",
+"av"
+],
+"MLB Home Run Derby VR": [
+"dep"
+],
+"Mobile Suit Gundam: Silver Phantom": [
+"sh",
+"ac"
+],
+"Moss": [
+"av",
+"puz"
+],
+"Moss: Book II": [
+"av",
+"puz"
+],
+"Moto Taxi": [
+"sim",
+"car"
+],
+"MudRunner VR": [
+"sim",
+"car"
+],
+"Myst": [
+"puz",
+"av"
+],
+"Neko Atsume Purrfect Kitty Collector": [
+"sim",
+"fam"
+],
+"Neon Blast VR": [
+"sh"
+],
+"Never Down - Only Up": [
+"pla"
+],
+"Ocean Rift": [
+"sim"
+],
+"Onward": [
+"sh"
+],
+"Paranormal Activity: The Lost Soul": [
+"te"
+],
+"Pavlov Shack": [
+"sh"
+],
+"Pets & Stuff": [
+"sim",
+"fam"
+],
+"Phantom: Covert Ops": [
+"ac",
+"sh"
+],
+"Police Car Chase - Car Racing Simulator - Car Driving": [
+"car"
+],
+"Premier League Player Football": [
+"dep"
+],
+"Premortal VR": [
+"te"
+],
+"PreyVR": [
+"te",
+"sh"
+],
+"Pro Shooter VR": [
+"sh"
+],
+"Quake2Quest": [
+"sh"
+],
+"Quake3Quest": [
+"sh"
+],
+"Quake4": [
+"sh"
+],
+"QuakeQuest": [
+"sh"
+],
+"Quantum Warfare": [
+"sh"
+],
+"QuestCraft": [
+"sv"
+],
+"Racket Pinball": [
+"fam"
+],
+"Ramcastle": [
+"est"
+],
+"Reach": [
+"av",
+"ac"
+],
+"Real VR Fishing": [
+"sim"
+],
+"Red Matter 2": [
+"av",
+"puz"
+],
+"Resident Evil 4": [
+"te",
+"ac"
+],
+"Return To Kurgansk": [
+"sh",
+"sv"
+],
+"Richie's Plank Experience": [
+"sim"
+],
+"Rick and Morty Virtual Rick-ality": [
+"av",
+"sim"
+],
+"ROLLERCOASTERS": [
+"sim"
+],
+"Room Escape": [
+"puz"
+],
+"RUSH": [
+"car",
+"ac"
+],
+"Samba de Amigo: Virtual Party": [
+"mus",
+"fam"
+],
+"Shadow": [
+"te"
+],
+"Shardfall": [
+"ac"
+],
+"Sherlock Holmes VR": [
+"puz",
+"av"
+],
+"Shinobi Breaker": [
+"ac"
+],
+"Shooter 360": [
+"sh"
+],
+"Silicon War-Blitz": [
+"est"
+],
+"Skybinder": [
+"ac"
+],
+"Skydance's BEHEMOTH": [
+"ac",
+"av"
+],
+"Snakes And Ladders": [
+"fam"
+],
+"Sniper Elite VR": [
+"sh"
+],
+"Sniper Elite VR: Winter Warrior": [
+"sh"
+],
+"Spatial Ops": [
+"sh"
+],
+"Speed Cube": [
+"puz"
+],
+"Sports Scramble": [
+"dep"
+],
+"Star Trek: Infection": [
+"te",
+"sh"
+],
+"Starship Troopers: Continuum": [
+"sh"
+],
+"Stranger Things VR": [
+"te",
+"av"
+],
+"Strike Rush": [
+"dep"
+],
+"Subway Sprinters": [
+"fam"
+],
+"SUPERHOT VR": [
+"sh",
+"ac"
+],
+"Supershop Simulator": [
+"sim"
+],
+"Survival Nation": [
+"sv"
+],
+"Surviving Mars Pioneer": [
+"est",
+"sim"
+],
+"Swordsman": [
+"ac"
+],
+"Synth Riders": [
+"mus"
+],
+"Task Force 9": [
+"sh"
+],
+"The Boys": [
+"ac"
+],
+"The Burst": [
+"ac"
+],
+"The Climb": [
+"sim"
+],
+"The Climb 2": [
+"sim"
+],
+"The Exorcist: Legion VR": [
+"te"
+],
+"The Fractured Room": [
+"puz"
+],
+"The Pirate: Republic of Nassau": [
+"ac",
+"av"
+],
+"The Smurfs - Flower Defense": [
+"est",
+"fam"
+],
+"The Wizards": [
+"ac",
+"rpg"
+],
+"The Wizards - Dark Times: Brotherhood": [
+"ac",
+"rpg"
+],
+"Thief VR: Legacy of Shadow": [
+"ac",
+"av"
+],
+"Titanic VR": [
+"av"
+],
+"Titanic: A Space Between": [
+"av",
+"puz"
+],
+"Tower of Titans": [
+"ac"
+],
+"Townscaper VR": [
+"sim"
+],
+"Train Sim World VR New York": [
+"sim"
+],
+"Transformers Beyond Reality Redux": [
+"sh"
+],
+"TriptoVR": [
+"sim"
+],
+"Tsuro - The Game of the Path": [
+"fam",
+"puz"
+],
+"Ultrawings": [
+"sim"
+],
+"Undead Citadel": [
+"ac"
+],
+"UNDERDOGS": [
+"lu",
+"ac"
+],
+"Unplugged: Air Guitar": [
+"mus"
+],
+"Vader Immortal: Episode I": [
+"av",
+"ac"
+],
+"Vader Immortal: Episode II": [
+"av",
+"ac"
+],
+"Vader Immortal: Episode III": [
+"av",
+"ac"
+],
+"Vampire: The Masquerade - Justice": [
+"ac",
+"av"
+],
+"Ven VR Adventure": [
+"pla",
+"av"
+],
+"VENDETTA FOREVER": [
+"sh"
+],
+"Very Bad Dreams": [
+"te"
+],
+"Vetrix": [
+"sh"
+],
+"Virtual Skate": [
+"dep"
+],
+"Vox Machinae": [
+"ac",
+"sh"
+],
+"VR Horror Stories": [
+"te"
+],
+"VR Sashimi Tanpopo": [
+"sim"
+],
+"VRacer Hoverbike": [
+"car"
+],
+"Walk the Plank": [
+"sim"
+],
+"Wanderer: The Fragments of Fate": [
+"rpg",
+"av"
+],
+"War of Wizards": [
+"ac"
+],
+"Wardwell House": [
+"te",
+"av"
+],
+"Warplanes: Air Corp": [
+"sim",
+"sh"
+],
+"Warplanes: Battles over Pacific": [
+"sim",
+"sh"
+],
+"Warplanes: WW1 Fighters": [
+"sim",
+"sh"
+],
+"World War Z VR": [
+"sh"
+],
+"Wraith: The Oblivion - Afterlife": [
+"te",
+"sh"
+],
+"Wrath: Aeon of Ruin VR": [
+"sh"
+],
+"Zero Caliber 2": [
+"sh"
+],
+"Zero Caliber: Reloaded": [
+"sh"
+],
+"Zombie Army VR": [
+"sh"
+],
+"ZOMBIE ELEVATOR": [
+"te"
+]
+}

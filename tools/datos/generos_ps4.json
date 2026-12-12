@@ -1,0 +1,4365 @@
+{
+"Ace Combat 7: Skies Unknown": [
+"sim",
+"ac"
+],
+"AEW Fight Forever": [
+"lu",
+"dep"
+],
+"Alan Wake Remastered": [
+"te",
+"ac"
+],
+"Aliens: Fireteam Elite": [
+"sh"
+],
+"All-In-One Sports": [
+"dep"
+],
+"AO Tennis 2": [
+"dep"
+],
+"Aragami 2": [
+"ac"
+],
+"Arizona Sunshine VR": [
+"sh",
+"sv"
+],
+"ARK: Ultimate Survivor Edition": [
+"sv",
+"ma"
+],
+"Armored Core VI: Fires of Rubicon": [
+"ac",
+"sh"
+],
+"The Ascent": [
+"ac",
+"rpg"
+],
+"Assassin's Creed III Remastered": [
+"ac",
+"av",
+"ma"
+],
+"Assassin's Creed IV Black Flag": [
+"ac",
+"av",
+"ma"
+],
+"Assassin's Creed Mirage": [
+"ac",
+"av"
+],
+"Assassin's Creed Odyssey": [
+"rpg",
+"ac",
+"ma"
+],
+"Assassin's Creed Rogue Remastered": [
+"ac",
+"av",
+"ma"
+],
+"Assassin's Creed The Ezio Collection": [
+"ac",
+"av",
+"ma"
+],
+"Assassin's Creed Unity": [
+"ac",
+"av",
+"ma"
+],
+"Assetto Corsa Competizione": [
+"car",
+"sim"
+],
+"Asterix & Obelix XXL 3: The Crystal Menhir": [
+"ac",
+"fam"
+],
+"Astroneer": [
+"sv",
+"av"
+],
+"Atomfall": [
+"sh",
+"sv"
+],
+"Atomic Heart": [
+"sh"
+],
+"Back 4 Blood": [
+"sh",
+"te"
+],
+"Balan Wonderworld": [
+"pla",
+"fam"
+],
+"Balatro": [
+"puz",
+"est"
+],
+"Baldur's Gate and Baldur's Gate II: Enhanced Editions": [
+"rpg"
+],
+"The Bard's Tale IV: Director's Cut": [
+"rpg"
+],
+"Batman: Arkham Knight": [
+"ac",
+"av",
+"ma"
+],
+"Battlefield Hardline Deluxe Edition": [
+"sh"
+],
+"Battlefield V": [
+"sh"
+],
+"Beat Saber": [
+"mus"
+],
+"Ben 10 Power Trip": [
+"ac",
+"fam"
+],
+"Bendy and the Ink Machine": [
+"te",
+"av"
+],
+"Biomutant": [
+"rpg",
+"ma"
+],
+"BioShock The Collection": [
+"sh"
+],
+"Blasphemous 2": [
+"pla",
+"ac"
+],
+"Blizzard Arcade Collection": [
+"fam"
+],
+"Borderlands 3": [
+"sh",
+"rpg"
+],
+"Borderlands: Game of the Year Edition": [
+"sh",
+"rpg"
+],
+"Borderlands: The Handsome Collection": [
+"sh",
+"rpg"
+],
+"Brawlhalla": [
+"lu",
+"fam"
+],
+"Broken Age": [
+"av",
+"puz"
+],
+"Burnout Paradise Remastered": [
+"car",
+"ma"
+],
+"Call of Duty: Black Ops": [
+"sh"
+],
+"Call of Duty: Black Ops 4": [
+"sh"
+],
+"Call of Duty: Black Ops Cold War": [
+"sh"
+],
+"Call of Duty: Black Ops II": [
+"sh"
+],
+"Call of Duty: Black Ops III": [
+"sh"
+],
+"Call of Duty: Infinite Warfare": [
+"sh"
+],
+"Call of Duty: Modern Warfare": [
+"sh"
+],
+"Call of Duty: Modern Warfare 2 Campaign Remastered": [
+"sh"
+],
+"Call of Duty: Modern Warfare II": [
+"sh"
+],
+"Call of Duty: Modern Warfare III": [
+"sh"
+],
+"Call of Duty: Modern Warfare Remastered": [
+"sh"
+],
+"Call of Duty: Vanguard": [
+"sh"
+],
+"Car Mechanic Simulator": [
+"sim"
+],
+"Car Mechanic Simulator 2021": [
+"sim"
+],
+"Cars 3: Driven to Win": [
+"car",
+"fam"
+],
+"Chernobylite": [
+"sh",
+"te",
+"sv"
+],
+"Child of Light": [
+"rpg",
+"pla"
+],
+"Control": [
+"ac",
+"sh"
+],
+"Crash Bandicoot 4: It's About Time": [
+"pla",
+"fam"
+],
+"Crash Bandicoot N. Sane Trilogy": [
+"pla",
+"fam"
+],
+"Crash Team Racing Nitro-Fueled": [
+"car",
+"fam"
+],
+"The Crew 2": [
+"car",
+"ma"
+],
+"Cris Tales": [
+"rpg"
+],
+"Crisis Core: Final Fantasy VII Reunion": [
+"rpg",
+"ac"
+],
+"Crysis 2 Remastered": [
+"sh"
+],
+"Crysis 3 Remastered": [
+"sh"
+],
+"Crysis Remastered": [
+"sh"
+],
+"Cuphead": [
+"pla",
+"ac"
+],
+"Cyberpunk 2077": [
+"rpg",
+"sh",
+"ma"
+],
+"The Dark Pictures Anthology: House of Ashes": [
+"te",
+"av"
+],
+"The Dark Pictures Anthology: Man of Medan": [
+"te",
+"av"
+],
+"The Dark Pictures Anthology: The Devil in Me": [
+"te",
+"av"
+],
+"Dark Souls Remastered": [
+"rpg",
+"ac"
+],
+"Darksiders II: Deathinitive Edition": [
+"ac",
+"rpg"
+],
+"Darksiders Warmastered Edition": [
+"ac"
+],
+"Daymare: 1994 Sandcastle": [
+"te",
+"sh"
+],
+"Days Gone": [
+"ac",
+"ma",
+"sv"
+],
+"Dead Cells": [
+"pla",
+"ac"
+],
+"Dead Rising": [
+"ac",
+"te"
+],
+"Death Stranding": [
+"av",
+"ac"
+],
+"Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles": [
+"lu"
+],
+"Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles 2 Deluxe Edition": [
+"lu"
+],
+"Diablo II: Resurrected": [
+"rpg",
+"ac"
+],
+"Diablo III: Reaper of Souls – Ultimate Evil Edition": [
+"rpg",
+"ac"
+],
+"DIRT 5": [
+"car"
+],
+"DiRT Rally 2.0": [
+"car"
+],
+"Dishonored 2": [
+"ac",
+"av"
+],
+"Dishonored Definitive Edition": [
+"ac",
+"av"
+],
+"Dishonored: Death of the Outsider": [
+"ac",
+"av"
+],
+"Divinity: Original Sin 2 – Definitive Edition": [
+"rpg",
+"est"
+],
+"Don't Starve Together: Console Edition": [
+"sv"
+],
+"DOOM 3": [
+"sh",
+"te"
+],
+"DOOM 64": [
+"sh"
+],
+"DOOM Eternal": [
+"sh"
+],
+"Dragon Age: Inquisition": [
+"rpg",
+"ma"
+],
+"Dragon Ball FighterZ": [
+"lu"
+],
+"Dragon Ball Xenoverse 2": [
+"lu",
+"rpg"
+],
+"Dragon Ball Z Kakarot": [
+"rpg",
+"ac",
+"ma"
+],
+"Dragon's Dogma: Dark Arisen": [
+"rpg",
+"ac",
+"ma"
+],
+"Dredge": [
+"av",
+"sim"
+],
+"EA Sports FC 24": [
+"dep"
+],
+"EA Sports FC 25": [
+"dep"
+],
+"EA Sports FC 26": [
+"dep"
+],
+"EA Sports FC 27": [
+"dep"
+],
+"Elden Ring Nightreign": [
+"ac",
+"rpg"
+],
+"Elden Ring: Shadow of the Erdtree": [
+"ac",
+"rpg"
+],
+"The Elder Scrolls V: Skyrim Special Edition": [
+"rpg",
+"ma"
+],
+"Elex 2": [
+"rpg"
+],
+"Elite Dangerous": [
+"sim",
+"sh"
+],
+"Evil Genius 2: World Domination": [
+"est",
+"sim"
+],
+"Evil West": [
+"sh",
+"ac"
+],
+"The Evil Within": [
+"te"
+],
+"The Evil Within 2": [
+"te"
+],
+"Expeditions: A MudRunner Game": [
+"sim"
+],
+"F1 24": [
+"car"
+],
+"Fallout 4": [
+"rpg",
+"sh",
+"ma"
+],
+"Far Cry 3 Blood Dragon Classic Edition": [
+"sh",
+"ma"
+],
+"Far Cry 3 Classic Edition": [
+"sh",
+"ma"
+],
+"Far Cry 4": [
+"sh",
+"ma"
+],
+"Far Cry 5": [
+"sh",
+"ma"
+],
+"Far Cry New Dawn": [
+"sh",
+"ma"
+],
+"Farming Simulator 22": [
+"sim"
+],
+"Fatal Fury: City of the Wolves": [
+"lu"
+],
+"Five Nights at Freddy's: Help Wanted": [
+"te"
+],
+"Five Nights at Freddy's: Security Breach": [
+"te"
+],
+"Fruit Ninja VR": [
+"fam"
+],
+"Furi": [
+"ac"
+],
+"Gang Beasts": [
+"lu",
+"fam"
+],
+"Ghost of Tsushima Director's Cut": [
+"ac",
+"ma"
+],
+"Ghostrunner": [
+"ac"
+],
+"Goat Simulator 3": [
+"sim",
+"ma"
+],
+"God of War Ragnarok": [
+"ac",
+"av"
+],
+"Gran Turismo 7": [
+"car",
+"sim"
+],
+"Granblue Fantasy: Relink": [
+"rpg",
+"ac"
+],
+"Grand Theft Auto V": [
+"ac",
+"ma",
+"sh"
+],
+"Grand Theft Auto: The Trilogy": [
+"ac",
+"ma"
+],
+"Green Hell": [
+"sv"
+],
+"Grid Legends": [
+"car"
+],
+"Grim Fandango Remastered": [
+"av",
+"puz"
+],
+"GRIS": [
+"pla",
+"av"
+],
+"Grounded": [
+"sv"
+],
+"Guilty Gear -Strive-": [
+"lu"
+],
+"Guns, Gore & Cannoli": [
+"sh"
+],
+"Hades": [
+"ac",
+"rpg"
+],
+"Hellblade: Senua's Sacrifice": [
+"ac",
+"av"
+],
+"High on Life": [
+"sh"
+],
+"Hitman": [
+"ac",
+"av"
+],
+"Hitman 2": [
+"ac",
+"av"
+],
+"Hitman 3": [
+"ac",
+"av"
+],
+"Hogwarts Legacy": [
+"rpg",
+"ac",
+"ma"
+],
+"Hollow Knight Silksong": [
+"pla",
+"ac"
+],
+"Homefront: The Revolution": [
+"sh",
+"ma"
+],
+"Horizon Chase 2": [
+"car"
+],
+"Horizon Forbidden West": [
+"ac",
+"rpg",
+"ma"
+],
+"Horizon Zero Dawn Complete Edition": [
+"ac",
+"rpg",
+"ma"
+],
+"Hot Wheels Unleashed 2: Turbocharged": [
+"car",
+"fam"
+],
+"Human Fall Flat": [
+"puz",
+"fam"
+],
+"Hungry Shark World": [
+"ac",
+"fam"
+],
+"INSIDE": [
+"pla",
+"puz"
+],
+"It Takes Two": [
+"av",
+"puz"
+],
+"JoJo's Bizarre Adventure: All-Star Battle R": [
+"lu"
+],
+"Judgment": [
+"ac",
+"av"
+],
+"Jurassic World Evolution": [
+"est",
+"sim"
+],
+"Jurassic World Evolution 2": [
+"sim",
+"est"
+],
+"Kena: Bridge of Spirits": [
+"ac",
+"av"
+],
+"Kingdom Hearts HD 1.5 + 2.5 ReMIX": [
+"rpg",
+"ac"
+],
+"Kingdom Hearts HD 2.8 Final Chapter Prologue": [
+"rpg",
+"ac"
+],
+"Kingdom Two Crowns": [
+"est"
+],
+"The Last Faith": [
+"pla",
+"ac"
+],
+"The Last of Us Part II": [
+"ac",
+"te",
+"av"
+],
+"Layers of Fear": [
+"te"
+],
+"Legacy of Kain: Soul Reaver 1 & 2 Remastered": [
+"ac",
+"av"
+],
+"LEGO Batman 3: Beyond Gotham": [
+"ac",
+"fam"
+],
+"LEGO Brawls": [
+"lu",
+"fam"
+],
+"LEGO City Undercover": [
+"ac",
+"fam",
+"ma"
+],
+"LEGO DC Super-Villains": [
+"ac",
+"fam"
+],
+"LEGO Harry Potter Collection": [
+"ac",
+"fam"
+],
+"LEGO Jurassic World": [
+"ac",
+"fam"
+],
+"LEGO Marvel Super Heroes": [
+"ac",
+"fam"
+],
+"LEGO Marvel Super Heroes 2": [
+"ac",
+"fam"
+],
+"LEGO Marvel's Avengers": [
+"ac",
+"fam"
+],
+"The LEGO Movie 2 Videogame": [
+"ac",
+"fam"
+],
+"The LEGO Movie Videogame": [
+"ac",
+"fam"
+],
+"The LEGO NINJAGO Movie Video Game": [
+"ac",
+"fam"
+],
+"LEGO Star Wars: The Skywalker Saga": [
+"ac",
+"fam"
+],
+"LEGO The Incredibles": [
+"ac",
+"fam"
+],
+"LEGO Voyagers": [
+"puz",
+"fam"
+],
+"LEGO Worlds": [
+"sv",
+"fam"
+],
+"Life is Strange: True Colors": [
+"av"
+],
+"Like a Dragon Gaiden: The Man Who Erased His Name": [
+"ac"
+],
+"Like a Dragon: Infinite Wealth": [
+"rpg"
+],
+"Like a Dragon: Ishin!": [
+"ac"
+],
+"Little Nightmares II": [
+"te",
+"pla"
+],
+"Little Nightmares III": [
+"te",
+"pla"
+],
+"Lollipop Chainsaw RePOP": [
+"ac"
+],
+"The Lord of the Rings: Gollum": [
+"av"
+],
+"Lords of the Fallen": [
+"ac",
+"rpg"
+],
+"Lost in Random": [
+"av"
+],
+"Mad Max": [
+"ac",
+"ma",
+"car"
+],
+"Madden NFL 25": [
+"dep"
+],
+"Mafia III: Definitive Edition": [
+"ac",
+"ma",
+"sh"
+],
+"Mafia: Definitive Edition": [
+"ac",
+"sh"
+],
+"Maneater": [
+"ac",
+"rpg"
+],
+"Martha is Dead": [
+"te",
+"av"
+],
+"Marvel's Guardians of the Galaxy": [
+"ac",
+"av"
+],
+"Marvel's Spider-Man": [
+"ac",
+"ma"
+],
+"Marvel's Spider-Man: Miles Morales": [
+"ac",
+"ma"
+],
+"Mass Effect Legendary Edition": [
+"rpg",
+"sh"
+],
+"Mass Effect: Andromeda": [
+"rpg",
+"sh"
+],
+"Max: The Curse of Brotherhood": [
+"pla",
+"puz"
+],
+"Mayhem Brawler": [
+"ac"
+],
+"MechWarrior 5: Mercenaries": [
+"sh",
+"sim"
+],
+"Metal Gear Solid 2: Sons of Liberty – Master Collection Version": [
+"ac"
+],
+"Metal Gear Solid 3: Snake Eater – Master Collection Version": [
+"ac"
+],
+"Metal Gear Solid – Master Collection Version": [
+"ac"
+],
+"Metaphor: ReFantazio": [
+"rpg"
+],
+"Metro Exodus": [
+"sh",
+"te"
+],
+"Middle-earth: Shadow of Mordor – Game of the Year Edition": [
+"ac",
+"ma"
+],
+"Minecraft": [
+"sv",
+"fam",
+"ma"
+],
+"Minecraft Legends": [
+"est"
+],
+"Mirror's Edge Catalyst": [
+"pla",
+"ac"
+],
+"Monster Boy and the Cursed Kingdom": [
+"pla",
+"fam"
+],
+"Mortal Kombat 11 Ultimate": [
+"lu"
+],
+"Moss": [
+"av",
+"puz"
+],
+"MotoGP 22": [
+"car"
+],
+"Murdered: Soul Suspect": [
+"av"
+],
+"Naruto Shippuden: Ultimate Ninja Storm Trilogy": [
+"lu"
+],
+"Naruto to Boruto: Shinobi Striker": [
+"ac"
+],
+"Naruto x Boruto Ultimate Ninja Storm Connections": [
+"lu"
+],
+"NBA 2K26": [
+"dep"
+],
+"Necromunda Hired Gun": [
+"sh"
+],
+"Need for Speed Heat": [
+"car",
+"ma"
+],
+"Need for Speed Payback Deluxe Edition": [
+"car"
+],
+"Need for Speed Rivals": [
+"car"
+],
+"New Super Lucky's Tale": [
+"pla",
+"fam"
+],
+"Ni no Kuni: Wrath of the White Witch Remastered": [
+"rpg"
+],
+"NieR:Automata": [
+"rpg",
+"ac"
+],
+"Nine Sols": [
+"pla",
+"ac"
+],
+"Ninja Gaiden: Ragebound": [
+"ac",
+"pla"
+],
+"No Man's Sky": [
+"sv",
+"av"
+],
+"Oddworld: Soulstorm": [
+"pla"
+],
+"Olympic Games Tokyo 2020": [
+"dep"
+],
+"One Piece Odyssey": [
+"rpg"
+],
+"The Outer Worlds": [
+"rpg",
+"sh"
+],
+"Outlast 2": [
+"te"
+],
+"Overcooked 2": [
+"fam"
+],
+"Persona 3 Reload": [
+"rpg"
+],
+"Persona 5 Royal": [
+"rpg"
+],
+"Pillars of Eternity Complete Edition": [
+"rpg"
+],
+"A Plague Tale: Innocence": [
+"av"
+],
+"Poppy Playtime: Chapter 5": [
+"te",
+"puz"
+],
+"Prey": [
+"sh",
+"ac"
+],
+"Prince of Persia: The Lost Crown": [
+"pla",
+"ac"
+],
+"Psychonauts": [
+"pla"
+],
+"Psychonauts 2": [
+"pla"
+],
+"The Quarry": [
+"te",
+"av"
+],
+"Rage 2": [
+"sh",
+"ma"
+],
+"Rayman Legends": [
+"pla",
+"fam"
+],
+"Red Dead Redemption": [
+"ac",
+"ma",
+"sh"
+],
+"Red Dead Redemption 2": [
+"ac",
+"av",
+"ma"
+],
+"Red Matter": [
+"av",
+"puz"
+],
+"Resident Evil 2 Remake": [
+"te",
+"ac"
+],
+"Resident Evil 3 Remake": [
+"te",
+"ac"
+],
+"Resident Evil 4": [
+"te",
+"ac"
+],
+"Resident Evil 6": [
+"te",
+"sh"
+],
+"Resident Evil 7 Gold Edition": [
+"te"
+],
+"Resident Evil Revelations 2": [
+"te",
+"sh"
+],
+"Resident Evil Village Gold Edition": [
+"te",
+"ac"
+],
+"Riders Republic": [
+"dep",
+"ma"
+],
+"Rocket League": [
+"dep",
+"car"
+],
+"Sackboy: A Big Adventure": [
+"pla",
+"fam"
+],
+"Saints Row: The Third Remastered": [
+"ac",
+"ma"
+],
+"Scarlet Nexus": [
+"ac",
+"rpg"
+],
+"Scars Above": [
+"sh"
+],
+"Sekiro: Shadows Die Twice": [
+"ac"
+],
+"Shadow of the Tomb Raider": [
+"ac",
+"av"
+],
+"Shadow Warrior 3": [
+"sh"
+],
+"Shinobi: Art of Vengeance": [
+"ac",
+"pla"
+],
+"Sifu": [
+"ac",
+"lu"
+],
+"The Sims 4": [
+"sim"
+],
+"The Sinking City": [
+"te",
+"av"
+],
+"Sniper Elite 5": [
+"sh"
+],
+"Sniper Ghost Warrior Contracts": [
+"sh"
+],
+"Sniper Ghost Warrior Contracts 2": [
+"sh"
+],
+"SnowRunner": [
+"sim",
+"car"
+],
+"Sonic Colors Ultimate": [
+"pla",
+"fam"
+],
+"Sonic Frontiers": [
+"pla",
+"ac",
+"ma"
+],
+"Sonic Racing CrossWorlds": [
+"car",
+"fam"
+],
+"Soulstice Deluxe Edition": [
+"ac"
+],
+"South Park: The Fractured but Whole": [
+"rpg",
+"est"
+],
+"South Park: The Stick of Truth": [
+"rpg"
+],
+"Spyro Reignited Trilogy": [
+"pla",
+"fam"
+],
+"Star Ocean: The Divine Force": [
+"rpg",
+"ac"
+],
+"Star Wars Battlefront": [
+"sh"
+],
+"Star Wars Battlefront II": [
+"sh"
+],
+"Star Wars Jedi: Fallen Order": [
+"ac",
+"av"
+],
+"Star Wars Jedi: Survivor": [
+"ac",
+"av"
+],
+"Starlink: Battle for Atlas": [
+"sh"
+],
+"Stellaris Console Edition": [
+"est"
+],
+"Stranger of Paradise: Final Fantasy Origin": [
+"ac",
+"rpg"
+],
+"Stray": [
+"av"
+],
+"Street Fighter 6": [
+"lu"
+],
+"Subnautica": [
+"sv",
+"av"
+],
+"Super Bomberman R 2": [
+"fam"
+],
+"Superhot: Mind Control Delete": [
+"sh"
+],
+"Superliminal": [
+"puz"
+],
+"Syphon Filter": [
+"ac"
+],
+"Tales of Arise": [
+"rpg",
+"ac"
+],
+"Tales of Berseria": [
+"rpg",
+"ac"
+],
+"Team Sonic Racing": [
+"car",
+"fam"
+],
+"Tekken 7": [
+"lu"
+],
+"Terraria": [
+"sv",
+"pla"
+],
+"Tetris Effect Connected": [
+"puz",
+"mus"
+],
+"The Thing Remastered": [
+"te",
+"ac"
+],
+"Tintin Reporter: Cigars of the Pharaoh": [
+"av"
+],
+"Tiny Tina's Wonderlands": [
+"sh",
+"rpg"
+],
+"Titanfall 2": [
+"sh"
+],
+"Tomb Raider I-III Remastered": [
+"ac",
+"av"
+],
+"Tomb Raider IV-VI Remastered": [
+"ac",
+"av"
+],
+"Tomb Raider Legend": [
+"ac",
+"av"
+],
+"Tony Hawk's Pro Skater 3 + 4": [
+"dep"
+],
+"TopSpin 2K25": [
+"dep"
+],
+"Torment: Tides of Numenera": [
+"rpg"
+],
+"Trackmania Turbo": [
+"car"
+],
+"Transformers: EarthSpark – Expedition": [
+"ac",
+"fam"
+],
+"Trials Fusion": [
+"car"
+],
+"Trials of Mana": [
+"rpg",
+"ac"
+],
+"Trials Rising": [
+"car"
+],
+"Trine 5: A Clockwork Conspiracy": [
+"pla",
+"puz"
+],
+"Trivial Pursuit Live": [
+"fam"
+],
+"Tropico 6": [
+"est",
+"sim"
+],
+"Truck Driver": [
+"sim"
+],
+"Unravel": [
+"pla",
+"puz"
+],
+"Unravel Two": [
+"pla",
+"puz"
+],
+"Until Dawn": [
+"te",
+"av"
+],
+"Vader Immortal: Episode I": [
+"av",
+"ac"
+],
+"Vader Immortal: Episode II": [
+"av",
+"ac"
+],
+"Vader Immortal: Episode III": [
+"av",
+"ac"
+],
+"Valkyrie Elysium": [
+"ac",
+"rpg"
+],
+"Vampire Survivors": [
+"ac"
+],
+"Visage": [
+"te"
+],
+"The Walking Dead: Destinies": [
+"sh",
+"te"
+],
+"The Walking Dead: Saints & Sinners": [
+"sh",
+"te"
+],
+"Wanted Dead": [
+"ac"
+],
+"Warhammer: Vermintide 2": [
+"ac"
+],
+"Wasteland 2: Director's Cut": [
+"rpg"
+],
+"Wasteland 3": [
+"rpg"
+],
+"Watch Dogs": [
+"ac",
+"ma"
+],
+"A Way Out": [
+"ac",
+"av"
+],
+"The Witcher 3: Wild Hunt – Complete Edition": [
+"rpg",
+"ma"
+],
+"The Wizards": [
+"ac",
+"rpg"
+],
+"Wo Long: Fallen Dynasty": [
+"ac",
+"rpg"
+],
+"Wolfenstein II: The New Colossus": [
+"sh"
+],
+"Wolfenstein Youngblood": [
+"sh"
+],
+"Wolfenstein: The New Order": [
+"sh"
+],
+"Wolfenstein: The Old Blood": [
+"sh"
+],
+"World War Z: Aftermath": [
+"sh",
+"te"
+],
+"Wreckfest": [
+"car"
+],
+"WWE 2K22": [
+"lu",
+"dep"
+],
+"WWE 2K23 Deluxe Edition": [
+"lu",
+"dep"
+],
+"XIII": [
+"sh"
+],
+"Yakuza 0": [
+"ac"
+],
+"Yakuza Kiwami": [
+"ac"
+],
+"Yakuza Kiwami 2": [
+"ac"
+],
+"Zombi": [
+"te"
+],
+"Zombie Army 4 Dead War": [
+"sh"
+],
+"1971 Project Helios": [
+"sh"
+],
+"7 Days To Die": [
+"sv",
+"sh"
+],
+"8-Bit Armies": [
+"est"
+],
+"Abyss: The Wraiths of Eden": [
+"av",
+"puz"
+],
+"ABZU": [
+"av"
+],
+"Accel World vs. Sword Art Online: Millennium Twilight": [
+"rpg",
+"ac"
+],
+"Ace Combat 5: The Unsung War": [
+"sim",
+"ac"
+],
+"Aces of the Luftwaffe Squadron": [
+"sim",
+"ac"
+],
+"Achilles: Legends Untold": [
+"rpg",
+"ac"
+],
+"Adam's Venture Origins": [
+"av",
+"puz"
+],
+"Adventure Time: Finn & Jake Investigations": [
+"av",
+"fam"
+],
+"Adventures of Pip": [
+"pla"
+],
+"Affected: The Manor": [
+"te"
+],
+"Agatha Christie – Hercule Poirot: The First Cases": [
+"av",
+"puz"
+],
+"Agatha Christie – Murder on the Orient Express": [
+"av",
+"puz"
+],
+"Agatha Christie: The ABC Murders": [
+"av",
+"puz"
+],
+"Age of Wonders: Planetfall": [
+"est"
+],
+"Agents of Mayhem": [
+"ac",
+"ma",
+"sh"
+],
+"Air Conflicts Double Pack": [
+"sim",
+"ac"
+],
+"Air Conflicts: Pacific Carriers": [
+"sim",
+"ac"
+],
+"Air Conflicts: Secret Wars": [
+"sim",
+"ac"
+],
+"Air Conflicts: Vietnam Ultimate Edition": [
+"sim",
+"ac"
+],
+"Akiba's Trip: Hellbound & Debriefed": [
+"ac",
+"rpg"
+],
+"Alekhine's Gun": [
+"ac"
+],
+"Alien: Isolation Nostromo Edition": [
+"te",
+"sv"
+],
+"All-Star Fruit Racing": [
+"car",
+"fam"
+],
+"Alpine: The Simulation Game": [
+"sim"
+],
+"Amnesia: Collection": [
+"te",
+"av"
+],
+"Among the Sleep": [
+"te",
+"av"
+],
+"Ancestors Legacy": [
+"est"
+],
+"Ancestors: The Humankind Odyssey": [
+"sv",
+"av"
+],
+"The Angry Birds Movie 2 VR: Under Pressure": [
+"puz",
+"fam"
+],
+"Angry Birds Star Wars": [
+"puz",
+"fam"
+],
+"Anima: Gate of Memories": [
+"ac",
+"rpg"
+],
+"Another Sight": [
+"av",
+"puz"
+],
+"AO International Tennis": [
+"dep"
+],
+"Aragami: Collector's Edition": [
+"ac"
+],
+"Arcade Game Series": [
+"fam"
+],
+"ArcaniA: The Complete Tale": [
+"rpg"
+],
+"ARK: Survival Evolved": [
+"sv",
+"ma"
+],
+"Armikrog": [
+"av",
+"puz"
+],
+"Ary and the Secret of Seasons": [
+"av",
+"ac"
+],
+"Ashen": [
+"rpg",
+"ac"
+],
+"Assassin's Creed Chronicles Trilogy Pack": [
+"pla",
+"ac"
+],
+"Assassin's Creed Freedom Cry": [
+"ac",
+"av"
+],
+"Assassin's Creed Origins Gold Edition": [
+"ac",
+"rpg",
+"ma"
+],
+"Assassin's Creed Syndicate Gold Edition": [
+"ac",
+"av",
+"ma"
+],
+"Assassin's Creed Valhalla Ultimate Edition": [
+"ac",
+"rpg",
+"ma"
+],
+"Assault Suit Leynos": [
+"ac",
+"sh"
+],
+"Assetto Corsa": [
+"car",
+"sim"
+],
+"Astro Bot Rescue Mission": [
+"pla",
+"fam"
+],
+"Atelier Firis: The Alchemist and the Mysterious Journey": [
+"rpg"
+],
+"Atelier Lulua: The Scion of Arland": [
+"rpg"
+],
+"Atelier Ryza: Ever Darkness & the Secret Hideout": [
+"rpg"
+],
+"Atelier Sophie: The Alchemist of the Mysterious Book": [
+"rpg"
+],
+"Attack on Titan 2: Final Battle": [
+"ac"
+],
+"Attack on Titan: Wings of Freedom": [
+"ac"
+],
+"ATV Renegades": [
+"car"
+],
+"Aven Colony": [
+"est",
+"sim"
+],
+"Axiom Verge": [
+"pla",
+"ac"
+],
+"Azkend 2": [
+"puz"
+],
+"Azur Lane Crosswave": [
+"sh"
+],
+"Azure Striker Gunvolt Striker": [
+"pla",
+"ac"
+],
+"Baboon": [
+"pla",
+"puz"
+],
+"Back to the Future: The Game": [
+"av"
+],
+"Backgammon Blitz": [
+"fam"
+],
+"Bad North": [
+"est"
+],
+"Badland: Game of the Year Edition": [
+"pla",
+"puz"
+],
+"Baldo: The Guardian Owls": [
+"av",
+"rpg"
+],
+"Bandit Six: Combined Arms": [
+"sh"
+],
+"Banner of the Maid": [
+"est",
+"rpg"
+],
+"The Banner Saga Trilogy": [
+"est",
+"rpg"
+],
+"Bastion": [
+"ac",
+"rpg"
+],
+"Batman: Arkham City": [
+"ac",
+"av",
+"ma"
+],
+"Batman: Return to Arkham – Arkham Asylum": [
+"ac",
+"av"
+],
+"Batman: The Telltale Series": [
+"av"
+],
+"Battle Chasers: Nightwar": [
+"rpg",
+"est"
+],
+"Battle Worlds: Kronos": [
+"est"
+],
+"Battlefield 1": [
+"sh"
+],
+"Battlefield 4 Premium Edition": [
+"sh"
+],
+"Bayonetta": [
+"ac"
+],
+"Beach Buggy Racing": [
+"car",
+"fam"
+],
+"Bear With Me: The Lost Robots": [
+"av",
+"puz"
+],
+"Bears Can't Drift!": [
+"car"
+],
+"Ben 10": [
+"ac",
+"fam"
+],
+"Beyond Eyes": [
+"av"
+],
+"Beyond: Two Souls": [
+"av"
+],
+"Big Pharma": [
+"est",
+"sim"
+],
+"Big Rumble Boxing: Creed Champions": [
+"dep",
+"lu"
+],
+"The Binding of Isaac: Rebirth": [
+"ac",
+"rpg"
+],
+"BioShock Infinite": [
+"sh"
+],
+"Black Mirror": [
+"te",
+"av"
+],
+"Blackguards 2": [
+"est",
+"rpg"
+],
+"Blade Strangers": [
+"lu"
+],
+"Blair Witch": [
+"te",
+"av"
+],
+"Blasphemous": [
+"pla",
+"ac"
+],
+"Blaster Master Zero": [
+"pla",
+"ac"
+],
+"BlazBlue: Central Fiction": [
+"lu"
+],
+"BlazBlue: Chronophantasma Extend": [
+"lu"
+],
+"Blood & Truth": [
+"sh"
+],
+"Bloodborne": [
+"rpg",
+"ac"
+],
+"Bloodstained: Ritual of the Night": [
+"pla",
+"ac"
+],
+"Blue Estate": [
+"sh"
+],
+"Boggle": [
+"puz",
+"fam"
+],
+"The Book of Unwritten Tales 2": [
+"av",
+"puz"
+],
+"Borderlands 2 VR": [
+"sh",
+"rpg"
+],
+"Bound": [
+"pla",
+"av"
+],
+"Bound By Flame": [
+"rpg",
+"ac"
+],
+"BoxVR": [
+"dep",
+"mus"
+],
+"Bratz: Flaunt Your Fashion": [
+"fam"
+],
+"Brawlout": [
+"lu"
+],
+"Breach & Clear: Deadline": [
+"est"
+],
+"The Bridge": [
+"puz"
+],
+"Broforce": [
+"ac",
+"pla"
+],
+"Broken Pieces": [
+"av",
+"te"
+],
+"Broken Sword 5: The Serpent's Curse": [
+"av",
+"puz"
+],
+"Brokenlore: Don't Watch": [
+"te"
+],
+"The Brookhaven Experiment": [
+"sh",
+"te"
+],
+"Brothers: A Tale of Two Sons": [
+"av",
+"puz"
+],
+"Bubsy: Paws on Fire!": [
+"pla",
+"fam"
+],
+"Budget Cuts": [
+"ac",
+"puz"
+],
+"Bulletstorm: Full Clip Edition": [
+"sh"
+],
+"Bus Simulator": [
+"sim"
+],
+"Bus Simulator 21": [
+"sim"
+],
+"Caladrius Blaze": [
+"sh"
+],
+"Call of Cthulhu": [
+"te",
+"av"
+],
+"Call of Duty: Advanced Warfare Atlas Limited Edition": [
+"sh"
+],
+"Call of Duty: Ghosts Gold Edition (español)": [
+"sh"
+],
+"Call of Duty: WWII Gold Edition": [
+"sh"
+],
+"The Callisto Protocol Digital Deluxe Edition": [
+"te",
+"ac"
+],
+"Capcom vs. SNK 2: Mark of the Millennium 2001": [
+"lu"
+],
+"Captain Tsubasa: Rise of New Champions": [
+"dep"
+],
+"Carmageddon: Max Damage": [
+"car",
+"ac"
+],
+"Carnival Games VR": [
+"fam"
+],
+"Cartoon Network: Battle Crashers": [
+"ac",
+"fam"
+],
+"Castle Crashers Remastered": [
+"ac",
+"fam"
+],
+"Castlevania Advance Collection": [
+"pla",
+"ac"
+],
+"Castlevania Anniversary Collection": [
+"pla",
+"ac"
+],
+"Castlevania Requiem: Symphony of the Night & Rondo of Blood": [
+"pla",
+"ac"
+],
+"Castlevania: Symphony of the Night (Dracula X)": [
+"pla",
+"ac"
+],
+"Catherine: Full Body": [
+"puz",
+"av"
+],
+"Celeste": [
+"pla"
+],
+"Chaos on Deponia": [
+"av",
+"puz"
+],
+"Chariot": [
+"pla",
+"puz"
+],
+"Children of Morta": [
+"rpg",
+"ac"
+],
+"Children of Zodiarcs": [
+"est",
+"rpg"
+],
+"Chocobo's Mystery Dungeon Every Buddy!": [
+"rpg"
+],
+"Chorus": [
+"sh"
+],
+"Chroma Squad": [
+"est",
+"rpg"
+],
+"Chronicles of Teddy: Harmony of Exidus": [
+"pla",
+"av"
+],
+"Citizens of Earth": [
+"rpg"
+],
+"Clash: Artifacts of Chaos Zeno Edition": [
+"ac",
+"rpg"
+],
+"Clicker Heroes": [
+"fam"
+],
+"Code Vein": [
+"rpg",
+"ac"
+],
+"Color Guardians": [
+"pla"
+],
+"Commandos 2 – HD Remaster": [
+"est"
+],
+"Conan Exiles": [
+"sv",
+"ma"
+],
+"Conscript": [
+"sh"
+],
+"Constructor": [
+"est",
+"sim"
+],
+"Contagion VR: Outbreak": [
+"sh",
+"te"
+],
+"Contra Anniversary Collection": [
+"sh"
+],
+"Contra Rogue Corps": [
+"sh"
+],
+"Contraptions": [
+"puz"
+],
+"Convergence: A League of Legends Story": [
+"est"
+],
+"Cooking Mama: Cookstar": [
+"sim",
+"fam"
+],
+"CoolPaintr VR": [
+"fam"
+],
+"Corpse Killer: 25th Anniversary Edition": [
+"sh"
+],
+"Cotton Guardian Force Saturn Tribute": [
+"sh"
+],
+"Creaks": [
+"puz",
+"av"
+],
+"Creature in the Well": [
+"ac",
+"av"
+],
+"Creed: Rise to Glory": [
+"dep"
+],
+"Crossout": [
+"sh",
+"car"
+],
+"Crow: The Legend": [
+"est"
+],
+"Crown Trick": [
+"rpg",
+"ac"
+],
+"Crystar": [
+"rpg",
+"ac"
+],
+"Cult of the Lamb Heretic Edition": [
+"ac",
+"sim"
+],
+"Curse of the Sea Rats": [
+"pla",
+"ac"
+],
+"Cursed Castilla (Maldita Castilla EX)": [
+"pla",
+"ac"
+],
+"Cyber Shadow": [
+"pla",
+"ac"
+],
+"Daedalus: The Awakening of Golden Jazz": [
+"av"
+],
+"Danganronpa 1·2 Reload": [
+"av"
+],
+"Danganronpa Another Episode: Ultra Despair Girls": [
+"ac"
+],
+"Dangerous Driving": [
+"car"
+],
+"Dariusburst: Chronicle Saviours": [
+"sh"
+],
+"Dark Alliance": [
+"rpg",
+"ac"
+],
+"Dark Mystery": [
+"puz"
+],
+"Dark Rose Valkyrie": [
+"rpg"
+],
+"Dark Souls II: Scholar of the First Sin": [
+"rpg",
+"ac"
+],
+"Dark Souls III: The Fire Fades Edition": [
+"rpg",
+"ac"
+],
+"Darkest Dungeon": [
+"rpg",
+"est"
+],
+"Darksiders Genesis": [
+"ac",
+"rpg"
+],
+"Darksiders III": [
+"ac",
+"rpg"
+],
+"Darkwood": [
+"te",
+"sv"
+],
+"Daymare: 1998": [
+"te",
+"sh"
+],
+"DCL: The Game": [
+"sim"
+],
+"de Blob 2": [
+"pla",
+"fam"
+],
+"Dead Island 2 Gold Edition": [
+"sh",
+"te"
+],
+"Dead Island Definitive Edition": [
+"sh",
+"te",
+"ma"
+],
+"Dead Island Riptide Definitive Edition": [
+"sh",
+"te",
+"ma"
+],
+"Dead or Alive 5 Last Round": [
+"lu"
+],
+"Dead or Alive 6": [
+"lu"
+],
+"Dead or Alive Xtreme 3: Fortune": [
+"dep"
+],
+"Dead or School": [
+"sh",
+"pla"
+],
+"Dead Rising 2: Off the Record": [
+"ac",
+"te"
+],
+"Dead Rising 4: Frank's Big Package": [
+"ac",
+"te"
+],
+"Dead Star": [
+"sh"
+],
+"Dead Synchronicity: Tomorrow Comes Today": [
+"av"
+],
+"Deadpool": [
+"ac"
+],
+"Death Tales": [
+"pla",
+"ac"
+],
+"Death's Gambit": [
+"pla",
+"ac"
+],
+"Deception IV: The Nightmare Princess": [
+"est",
+"ac"
+],
+"Deer Hunter Reloaded": [
+"sim"
+],
+"Deliver Us the Moon": [
+"av",
+"puz"
+],
+"Demon Gaze II": [
+"rpg"
+],
+"Demons Crystals": [
+"puz"
+],
+"Deponia": [
+"av",
+"puz"
+],
+"Desert Child": [
+"ac"
+],
+"Desperados III": [
+"est",
+"ac"
+],
+"Destroy All Humans": [
+"ac",
+"sh"
+],
+"Destroy All Humans! 2": [
+"ac",
+"sh"
+],
+"Detroit: Become Human": [
+"av"
+],
+"Deus Ex: Mankind Divided": [
+"ac",
+"sh"
+],
+"Devil May Cry 3 Special Edition": [
+"ac"
+],
+"Devil May Cry 4 Special Edition": [
+"ac"
+],
+"Devil May Cry 5": [
+"ac"
+],
+"Devil May Cry HD Collection": [
+"ac"
+],
+"Dex": [
+"ac",
+"rpg"
+],
+"DEXED": [
+"av"
+],
+"Digimon Story: Cyber Sleuth": [
+"rpg"
+],
+"Digimon World: Next Order": [
+"rpg"
+],
+"DiRT 4": [
+"car"
+],
+"DiRT Rally": [
+"car"
+],
+"Disaster Report 4: Summer Memories": [
+"av",
+"sv"
+],
+"Disco Elysium": [
+"rpg"
+],
+"Disney Classic Games: Aladdin and The Lion King": [
+"pla",
+"fam"
+],
+"Disney Infinity 3.0": [
+"ac",
+"fam"
+],
+"Dissidia Final Fantasy NT": [
+"lu"
+],
+"Divinity: Original Sin Enhanced Edition": [
+"rpg",
+"est"
+],
+"DmC Devil May Cry Definitive Edition": [
+"ac"
+],
+"Doctor Who: The Edge of Time": [
+"av"
+],
+"Dogchild": [
+"pla"
+],
+"Doki-Doki Universe": [
+"av",
+"fam"
+],
+"Don't Die, Mr. Robot!": [
+"sh"
+],
+"Don't Knock Twice": [
+"te"
+],
+"DOOM (2016)": [
+"sh"
+],
+"DOOM (clásico)": [
+"sh"
+],
+"DOOM II (clásico)": [
+"sh"
+],
+"Double Dragon & Kunio-kun Retro Brawler Bundle": [
+"ac"
+],
+"Downwell": [
+"pla",
+"ac"
+],
+"Dragon Ball Xenoverse": [
+"lu",
+"rpg"
+],
+"Dragon Fantasy: The Black Tome of Ice": [
+"rpg"
+],
+"Dragon Fin Soup": [
+"rpg"
+],
+"Dragon Quest Builders": [
+"sv",
+"rpg"
+],
+"Dragon Quest Builders 2": [
+"sv",
+"rpg"
+],
+"Dragon Quest XI: Echoes of an Elusive Age": [
+"rpg"
+],
+"Dragon's Crown Pro": [
+"ac",
+"rpg"
+],
+"Draugen": [
+"av"
+],
+"Dreams": [
+"sim"
+],
+"Dreams Universe": [
+"sim"
+],
+"Drive!Drive!Drive!": [
+"car"
+],
+"Driveclub Limited Edition": [
+"car"
+],
+"Dungeon Punks": [
+"rpg",
+"ac"
+],
+"Dungeons 3": [
+"est"
+],
+"Dying Light 2 Stay Human Ultimate Edition": [
+"ac",
+"rpg",
+"ma",
+"te"
+],
+"Dying Light: The Following – Enhanced Edition": [
+"ac",
+"te",
+"ma"
+],
+"Dynasty Warriors 8: Empires": [
+"ac",
+"est"
+],
+"Dynasty Warriors 9": [
+"ac",
+"ma"
+],
+"EA Sports UFC 3": [
+"dep",
+"lu"
+],
+"EA Sports UFC 4": [
+"dep",
+"lu"
+],
+"Earth Defense Force 4.1: The Shadow of New Despair": [
+"sh"
+],
+"Earth's Dawn": [
+"ac"
+],
+"Earthlock: Festival of Magic": [
+"rpg"
+],
+"ECHO": [
+"puz",
+"av"
+],
+"eFootball 2022": [
+"dep"
+],
+"ELEX": [
+"rpg",
+"ma"
+],
+"Empire of Sin": [
+"est"
+],
+"Emulador de SNES": [
+"fam"
+],
+"Emulador Gearsystem": [
+"fam"
+],
+"Emulador NES": [
+"fam"
+],
+"End of Eternity 4KHD Edition": [
+"rpg"
+],
+"Ender Lilies: Quietus of the Knights": [
+"pla",
+"ac"
+],
+"Enigmatis 3: The Shadow of Karkhala": [
+"av",
+"puz"
+],
+"Entwined": [
+"puz"
+],
+"Escape Plan": [
+"puz"
+],
+"Euro Fishing": [
+"sim"
+],
+"EVE Valkyrie": [
+"sh",
+"sim"
+],
+"Everspace": [
+"sh"
+],
+"Everybody's Gone to the Rapture": [
+"av"
+],
+"Evolve": [
+"sh"
+],
+"F1 2021": [
+"car"
+],
+"F1 2022": [
+"car"
+],
+"F1 2023": [
+"car"
+],
+"Fade to Silence": [
+"sv"
+],
+"Fairy Tail": [
+"rpg"
+],
+"Fairy Tail 2": [
+"rpg"
+],
+"Fallen Legion Revenants": [
+"rpg",
+"est"
+],
+"Fallen Legion: Sins of an Empire": [
+"rpg",
+"est"
+],
+"Fallout Shelter": [
+"sim"
+],
+"Far Cry 6 Collector's Edition": [
+"sh",
+"ma"
+],
+"Far Cry Primal Special Edition": [
+"ac",
+"ma",
+"sv"
+],
+"FAR: Lone Sails": [
+"puz",
+"av"
+],
+"Farming Simulator 15": [
+"sim"
+],
+"Farming Simulator 19": [
+"sim"
+],
+"Farpoint": [
+"sh"
+],
+"Fast & Furious Crossroads": [
+"car"
+],
+"Fat Princess Adventures": [
+"ac",
+"rpg"
+],
+"Fate/Extella: The Umbral Star": [
+"ac"
+],
+"Fate/Grand Order VR feat. Mash Kyrielight": [
+"av"
+],
+"Fated: The Silent Oath": [
+"av"
+],
+"FIA European Truck Racing Championship": [
+"car"
+],
+"Fimbul": [
+"ac"
+],
+"Final Fantasy IX": [
+"rpg"
+],
+"Final Fantasy Type-0 HD": [
+"rpg",
+"ac"
+],
+"Final Fantasy VII Remake": [
+"rpg",
+"ac"
+],
+"Final Fantasy VIII Remastered": [
+"rpg"
+],
+"Final Fantasy X/X-2 HD Remaster": [
+"rpg"
+],
+"Final Fantasy XII: The Zodiac Age": [
+"rpg"
+],
+"Final Fantasy XV Royal Edition": [
+"rpg",
+"ac",
+"ma"
+],
+"Final Fantasy XV: Episode Duscae": [
+"rpg",
+"ac"
+],
+"Firefighters: Airport Fire Department": [
+"sim"
+],
+"Firewatch": [
+"av"
+],
+"Fist of the North Star: Lost Paradise": [
+"ac",
+"ma"
+],
+"FlatOut 4: Total Insanity": [
+"car"
+],
+"Flinthook": [
+"pla",
+"ac"
+],
+"Flockers": [
+"puz"
+],
+"For The King": [
+"rpg",
+"est"
+],
+"Forager": [
+"sv"
+],
+"The Forest": [
+"sv",
+"te"
+],
+"Forestry 2017: The Simulation": [
+"sim"
+],
+"forma.8": [
+"av"
+],
+"Fragments of Him": [
+"av"
+],
+"Frantics": [
+"fam"
+],
+"Front Mission 1st Remake": [
+"est"
+],
+"Front Mission 2 Remake": [
+"est"
+],
+"Frostpunk": [
+"est",
+"sv"
+],
+"Frozen Free Fall: Snowball Fight": [
+"puz",
+"fam"
+],
+"Full Throttle Remastered": [
+"av"
+],
+"Future Unfolding": [
+"av"
+],
+"Futuridium EP Deluxe": [
+"sh"
+],
+"Gal*Gun 2": [
+"sh"
+],
+"Gal*Gun: Double Peace": [
+"sh"
+],
+"Galak-Z": [
+"sh"
+],
+"Game of Thrones: A Telltale Games Series": [
+"av"
+],
+"Garfield Lasagna Party": [
+"fam"
+],
+"Gas Guzzlers Extreme": [
+"car"
+],
+"Gauntlet": [
+"ac",
+"rpg"
+],
+"Get Even": [
+"sh",
+"av"
+],
+"Ghost of a Tale": [
+"rpg",
+"av"
+],
+"Ghost Parade": [
+"sim"
+],
+"Ghostbusters": [
+"sh"
+],
+"Ghostbusters: The Video Game Remastered": [
+"sh"
+],
+"Ginger: Beyond the Crystal": [
+"pla",
+"av"
+],
+"Gintama Rumble": [
+"ac"
+],
+"Girls und Panzer Dream Tank Match": [
+"sim"
+],
+"God Eater 2: Rage Burst": [
+"ac",
+"rpg"
+],
+"God Eater 3": [
+"ac",
+"rpg"
+],
+"God Eater Resurrection": [
+"ac",
+"rpg"
+],
+"God of War": [
+"ac",
+"av"
+],
+"God of War III Remastered": [
+"ac"
+],
+"God Wars: Future Past": [
+"est",
+"rpg"
+],
+"Godzilla": [
+"ac"
+],
+"Golem": [
+"av"
+],
+"Golf Club Wasteland": [
+"pla"
+],
+"Gone Home Console Edition": [
+"av"
+],
+"Gran Turismo Sport": [
+"car"
+],
+"Granblue Fantasy: Versus": [
+"lu"
+],
+"Grand Ages: Medieval": [
+"est"
+],
+"The Grand Tour Game": [
+"car"
+],
+"Gravel": [
+"car"
+],
+"Gravity Rush 2": [
+"ac",
+"av"
+],
+"Gravity Rush Remastered": [
+"ac",
+"av"
+],
+"GreedFall": [
+"rpg"
+],
+"GRID": [
+"car"
+],
+"Grime": [
+"pla",
+"ac"
+],
+"Guacamelee! 2": [
+"pla",
+"ac"
+],
+"Guilty Gear Xrd -Revelator-": [
+"lu"
+],
+"Guilty Gear Xrd -Sign-": [
+"lu"
+],
+"Gun Club VR": [
+"sh"
+],
+"Gundam Versus": [
+"ac"
+],
+"Gungrave VR": [
+"sh"
+],
+"Gunjack": [
+"sh"
+],
+"Guns, Gore & Cannoli 2": [
+"sh"
+],
+"Hardcore Mecha": [
+"ac",
+"pla"
+],
+"Hardware Rivals": [
+"ac"
+],
+"Harvest Moon: Mad Dash": [
+"sim",
+"fam"
+],
+"Hasbro Family Fun Pack": [
+"fam"
+],
+"Hatsune Miku VR Future Live": [
+"mus"
+],
+"Hatsune Miku: Project DIVA X": [
+"mus"
+],
+"Heart&Slash": [
+"ac"
+],
+"Heavy Rain": [
+"av"
+],
+"Hell Warders": [
+"ac"
+],
+"Helldivers": [
+"sh"
+],
+"Helldivers: Super-Earth Ultimate Edition": [
+"sh"
+],
+"HellMut": [
+"pla"
+],
+"Hellpoint": [
+"rpg",
+"ac"
+],
+"Heroland": [
+"est"
+],
+"Hidden Agenda": [
+"fam"
+],
+"Hitman Absolution HD": [
+"ac"
+],
+"Hitman Blood Money HD": [
+"ac"
+],
+"Hob": [
+"av",
+"puz"
+],
+"Hollow Knight": [
+"pla",
+"ac"
+],
+"Home": [
+"te"
+],
+"The Hong Kong Massacre": [
+"sh"
+],
+"The House in Fata Morgana": [
+"av"
+],
+"How to Survive: Storm Warning Edition": [
+"sv",
+"ac"
+],
+"Huntdown": [
+"sh",
+"pla"
+],
+"Hustle Kings": [
+"dep"
+],
+"I am Setsuna": [
+"rpg"
+],
+"Ice Age: Scrat's Nutty Adventure": [
+"pla",
+"fam"
+],
+"Immortal Legacy": [
+"av",
+"te"
+],
+"Immortal Unchained": [
+"rpg",
+"ac"
+],
+"The Incredible Adventures of Van Helsing III": [
+"rpg",
+"ac"
+],
+"Industry Giant 2": [
+"est",
+"sim"
+],
+"inFAMOUS First Light": [
+"ac",
+"ma"
+],
+"inFAMOUS Second Son": [
+"ac",
+"ma"
+],
+"Infinity Runner": [
+"ac"
+],
+"Injustice 2": [
+"lu"
+],
+"The Inpatient": [
+"te"
+],
+"Insurgency: Sandstorm": [
+"sh"
+],
+"The Invisible Hours": [
+"av"
+],
+"Ion Fury": [
+"sh"
+],
+"J-STARS Victory VS+": [
+"lu"
+],
+"Jak and Daxter: The Precursor Legacy": [
+"pla",
+"fam"
+],
+"John Wick Hex": [
+"est"
+],
+"JoJo's Bizarre Adventure: Eyes of Heaven": [
+"ac"
+],
+"Journey Collector's Edition": [
+"av"
+],
+"Journey to the Savage Planet": [
+"av",
+"sh"
+],
+"Jujutsu Kaisen Cursed Clash Ultimate Edition": [
+"lu"
+],
+"Jump Force": [
+"lu"
+],
+"Jump King": [
+"pla"
+],
+"Just Cause 3": [
+"ac",
+"ma"
+],
+"Just Cause 4": [
+"ac",
+"ma"
+],
+"Just Dance 2016": [
+"mus",
+"fam"
+],
+"Just Dance 2018": [
+"mus",
+"fam"
+],
+"Just Dance 2020": [
+"mus",
+"fam"
+],
+"Kandagawa Jet Girls": [
+"car"
+],
+"Kaze and the Wild Masks": [
+"pla"
+],
+"Kill la Kill -IF-": [
+"ac"
+],
+"Killing Floor 2": [
+"sh"
+],
+"Killzone Shadow Fall": [
+"sh"
+],
+"The King of Fighters 2002 Unlimited Match": [
+"lu"
+],
+"Kingdom Come: Deliverance Royal Edition": [
+"rpg",
+"ma"
+],
+"Kingdom Hearts III": [
+"rpg",
+"ac"
+],
+"Kingdom Hearts: Melody of Memory": [
+"mus"
+],
+"Kingdoms of Amalur: Re-Reckoning": [
+"rpg",
+"ac",
+"ma"
+],
+"Knack": [
+"pla",
+"fam"
+],
+"Knack 2": [
+"pla",
+"fam"
+],
+"Kung Fu Panda: Showdown of Legendary Legends": [
+"lu",
+"fam"
+],
+"L.A. Noire": [
+"av",
+"ma"
+],
+"La Voz": [
+"mus"
+],
+"La-Mulana": [
+"pla",
+"av"
+],
+"La-Mulana 2": [
+"pla",
+"av"
+],
+"Langrisser I & II": [
+"est",
+"rpg"
+],
+"Lara Croft and the Temple of Osiris": [
+"ac",
+"av"
+],
+"Lara Croft GO": [
+"puz"
+],
+"The Last Guardian": [
+"av",
+"puz"
+],
+"The Last of Us Remastered": [
+"ac",
+"av",
+"te"
+],
+"The Last Remnant Remastered": [
+"rpg"
+],
+"The Last Tinker": [
+"pla",
+"fam"
+],
+"The Last Wind Monk": [
+"pla"
+],
+"LawBreakers": [
+"sh"
+],
+"Left Alive": [
+"sh",
+"ac"
+],
+"Legacy of Kain: Defiance Remastered": [
+"ac",
+"av"
+],
+"The Legend of Heroes: Trails into Reverie": [
+"rpg"
+],
+"The Legend of Heroes: Trails of Cold Steel IV": [
+"rpg"
+],
+"The Legend of Heroes: Trails through Daybreak II": [
+"rpg"
+],
+"Legend of Kay Anniversary": [
+"pla",
+"ac"
+],
+"LEGO 2K Drive Awesome Rivals Edition": [
+"car",
+"fam",
+"ma"
+],
+"LEGO Star Wars: The Force Awakens": [
+"ac",
+"fam"
+],
+"LEGO The Hobbit": [
+"ac",
+"fam"
+],
+"Let's Sing 2022": [
+"mus"
+],
+"Lichdom: Battlemage": [
+"ac",
+"rpg"
+],
+"Lies of P: Overture": [
+"rpg",
+"ac"
+],
+"Life is Strange": [
+"av"
+],
+"Life is Strange 2": [
+"av"
+],
+"Life is Strange: Before the Storm": [
+"av"
+],
+"Like a Dragon: Pirate Yakuza in Hawaii Digital Deluxe Edition": [
+"ac",
+"rpg",
+"ma"
+],
+"Little Nightmares": [
+"pla",
+"te",
+"puz"
+],
+"Little Town Hero": [
+"rpg",
+"est"
+],
+"LittleBigPlanet 3": [
+"pla",
+"fam"
+],
+"Lode Runner Legacy": [
+"pla",
+"puz"
+],
+"The Long Journey Home": [
+"est",
+"rpg"
+],
+"Lumo": [
+"pla",
+"puz"
+],
+"Madden NFL 23": [
+"dep"
+],
+"Madden NFL 24": [
+"dep"
+],
+"Mages of Mystralia": [
+"ac",
+"rpg"
+],
+"Magicka 2": [
+"ac"
+],
+"Maid of Sker": [
+"te"
+],
+"Mario Mania": [
+"pla",
+"fam"
+],
+"Mark of the Ninja Remastered": [
+"pla",
+"ac"
+],
+"Mars Odyssey": [
+"est"
+],
+"Marvel vs. Capcom: Infinite": [
+"lu"
+],
+"Marvel's Guardians of the Galaxy: The Telltale Series": [
+"av"
+],
+"Matterfall": [
+"sh"
+],
+"Media Player": [
+"sim"
+],
+"MediEvil": [
+"ac",
+"av"
+],
+"Mega Man 11": [
+"pla",
+"ac"
+],
+"Mega Man Legacy Collection": [
+"pla",
+"ac"
+],
+"Mega Man Legacy Collection 2": [
+"pla",
+"ac"
+],
+"Mega Man X Legacy Collection": [
+"pla",
+"ac"
+],
+"Mega Man X Legacy Collection 2": [
+"pla",
+"ac"
+],
+"Megadimension Neptunia VII": [
+"rpg"
+],
+"Mercenaries Wings": [
+"sim",
+"sh"
+],
+"The Messenger": [
+"pla",
+"ac"
+],
+"Metal Gear & Metal Gear 2: Solid Snake": [
+"ac"
+],
+"Metal Gear Solid V: The Definitive Experience": [
+"ac",
+"ma",
+"sh"
+],
+"Metal Gear Solid: Master Collection Vol. 1": [
+"ac"
+],
+"Metro Redux": [
+"sh",
+"te"
+],
+"Mickey Storm and the Cursed Mask": [
+"pla"
+],
+"Middle-earth: Shadow of War": [
+"ac",
+"ma"
+],
+"Mighty No. 9": [
+"pla",
+"ac"
+],
+"Minecraft Dungeons Ultimate Edition": [
+"rpg",
+"ac"
+],
+"Minecraft: Story Mode": [
+"av"
+],
+"El Ministerio del Tiempo VR: Salvar el tiempo": [
+"av"
+],
+"MLB The Show 22": [
+"dep"
+],
+"MLB The Show 24": [
+"dep"
+],
+"Monster Energy Supercross – The Official Videogame": [
+"car"
+],
+"Monster Energy Supercross – The Official Videogame 3": [
+"car"
+],
+"Monster Hunter Rise: Sunbreak": [
+"rpg",
+"ac"
+],
+"Monster Hunter: World": [
+"rpg",
+"ac"
+],
+"Monster Jam Steel Titans": [
+"car"
+],
+"MoonScars": [
+"pla",
+"ac"
+],
+"Mortal Kombat XL": [
+"lu"
+],
+"Moto Racer 4": [
+"car"
+],
+"MotoGP 17": [
+"car"
+],
+"Mount & Blade II: Bannerlord": [
+"est",
+"rpg",
+"ma"
+],
+"Moving Out": [
+"fam",
+"sim"
+],
+"The Mummy Demastered": [
+"pla",
+"ac"
+],
+"Mutant Year Zero: Road to Eden": [
+"est",
+"rpg"
+],
+"MX vs. ATV Supercross Encore": [
+"car"
+],
+"MXGP2 – The Official Motocross Videogame": [
+"car"
+],
+"MXGP3 – The Official Motocross Videogame": [
+"car"
+],
+"My Hero One's Justice": [
+"lu"
+],
+"My Hero One's Justice 2": [
+"lu"
+],
+"My Memory of Us": [
+"pla",
+"puz"
+],
+"Mystery Chronicle One Way Heroics": [
+"rpg"
+],
+"Narcos: Rise of the Cartels": [
+"est"
+],
+"Naruto Shippuden: Ultimate Ninja Storm 4 Road to Boruto": [
+"lu"
+],
+"NASCAR Heat 2": [
+"car"
+],
+"NASCAR Heat 5": [
+"car"
+],
+"Natural Doctrine": [
+"est",
+"rpg"
+],
+"NBA 2K Playgrounds 2": [
+"dep"
+],
+"NBA 2K24": [
+"dep"
+],
+"NEO: The World Ends with You": [
+"rpg",
+"ac"
+],
+"Neptunia x Senran Kagura: Ninja Wars": [
+"ac"
+],
+"NHL 23": [
+"dep"
+],
+"Ni no Kuni II: Revenant Kingdom": [
+"rpg"
+],
+"Nickelodeon All Stars Brawl": [
+"lu"
+],
+"Nickelodeon Kart Racers 2: Grand Prix": [
+"car",
+"fam"
+],
+"NieR Replicant ver.1.22474487139": [
+"rpg",
+"ac"
+],
+"Night Trap – 25th Anniversary Edition": [
+"av"
+],
+"Nightmares from the Deep 3: Davy Jones": [
+"av",
+"puz"
+],
+"Nights of Azure": [
+"rpg"
+],
+"Nights of Azure 2: Bride of the New Moon": [
+"rpg"
+],
+"Nioh 2": [
+"rpg",
+"ac"
+],
+"Nioh Complete Edition": [
+"rpg",
+"ac"
+],
+"Nitroplus Blasterz: Heroines Infinite Duel": [
+"lu"
+],
+"No More Heroes 3": [
+"ac"
+],
+"Nobunaga's Ambition: Sphere of Influence": [
+"est"
+],
+"Observer": [
+"te",
+"av"
+],
+"Oceanhorn": [
+"av",
+"ac"
+],
+"Octopath Traveler 0": [
+"rpg"
+],
+"Octopath Traveler 2": [
+"rpg"
+],
+"Odallus": [
+"pla",
+"ac"
+],
+"Oddworld: New 'n' Tasty": [
+"pla",
+"puz"
+],
+"Odin Sphere Leifthrasir": [
+"rpg",
+"ac"
+],
+"One Piece Burning Blood": [
+"lu"
+],
+"One Piece Pirate Warriors 3": [
+"ac"
+],
+"One Piece Pirate Warriors 4": [
+"ac"
+],
+"One Piece Unlimited World Red Deluxe Edition": [
+"ac"
+],
+"One Piece World Seeker": [
+"ac",
+"ma"
+],
+"One Punch Man: A Hero Nobody Knows": [
+"lu"
+],
+"Onechanbara Z2: Chaos": [
+"ac"
+],
+"Orcs Must Die 3": [
+"est",
+"ac"
+],
+"The Order 1886": [
+"sh",
+"av"
+],
+"Othercide": [
+"est",
+"rpg"
+],
+"Our World Is Ended": [
+"av"
+],
+"Outlast Trinity": [
+"te"
+],
+"Outward": [
+"rpg",
+"sv",
+"ma"
+],
+"Overpass": [
+"car"
+],
+"Override: Mech City Brawl": [
+"lu"
+],
+"Owlboy": [
+"pla",
+"av"
+],
+"Pac-Man Championship Edition 2 + Arcade Game Series": [
+"fam"
+],
+"Panzer Dragoon Remake": [
+"sh"
+],
+"PaRappa the Rapper Remastered": [
+"mus"
+],
+"Past Cure": [
+"te",
+"ac"
+],
+"Pathfinder: Kingmaker": [
+"rpg"
+],
+"Pathfinder: Wrath of the Righteous": [
+"rpg"
+],
+"Payday 2: Crimewave Edition": [
+"sh"
+],
+"Peaky Blinders: Mastermind": [
+"est",
+"puz"
+],
+"Penn & Teller VR: Frankly Unfair, Unkind, Unnecessary, & Underhanded": [
+"fam"
+],
+"Persona 5": [
+"rpg"
+],
+"Persona 5 Strikers": [
+"ac",
+"rpg"
+],
+"Persona 5 Tactica Digital Deluxe Edition": [
+"est",
+"rpg"
+],
+"PGA Tour 2K23": [
+"dep"
+],
+"Phantom Doctrine": [
+"est"
+],
+"Pillars of Eternity II: Deadfire": [
+"rpg"
+],
+"Pineview Drive": [
+"te"
+],
+"PixARK": [
+"sv",
+"ma"
+],
+"The Playroom": [
+"fam"
+],
+"Pool Nation": [
+"dep"
+],
+"Power Rangers: Battle for the Grid": [
+"lu"
+],
+"Predator: Hunting Grounds": [
+"sh"
+],
+"Prison Architect: PlayStation 4 Edition": [
+"est",
+"sim"
+],
+"Professional Farmer 2017": [
+"sim"
+],
+"Project CARS": [
+"car",
+"sim"
+],
+"Project CARS 2": [
+"car",
+"sim"
+],
+"Project CARS 3": [
+"car"
+],
+"Prototype Biohazard Bundle": [
+"ac",
+"ma"
+],
+"Punchline": [
+"puz"
+],
+"Pure Hold'em World Poker Championship": [
+"fam"
+],
+"Putty Squad": [
+"pla",
+"fam"
+],
+"The Quiet Man": [
+"ac"
+],
+"R.B.I. Baseball 20": [
+"dep"
+],
+"Raiden V Director's Cut": [
+"sh"
+],
+"Raiders of the Broken Planet": [
+"sh"
+],
+"Rain World": [
+"pla",
+"sv"
+],
+"Rainbow Moon": [
+"rpg"
+],
+"Raji: An Ancient Epic": [
+"ac",
+"av"
+],
+"Ratchet & Clank": [
+"pla",
+"ac",
+"fam"
+],
+"Real Heroes Firefighter": [
+"sim"
+],
+"Red Faction": [
+"sh"
+],
+"Red Faction Guerrilla Re-Mars-tered": [
+"sh",
+"ma"
+],
+"Redemption Reapers": [
+"est",
+"rpg"
+],
+"Remothered: Broken Porcelain": [
+"te"
+],
+"Republique": [
+"av",
+"ac"
+],
+"Resident Evil 5": [
+"te",
+"sh"
+],
+"Resident Evil Code: Veronica X": [
+"te",
+"sv"
+],
+"Resident Evil Origins Collection": [
+"te",
+"sv"
+],
+"Resident Evil Revelations": [
+"te",
+"sh"
+],
+"RICO": [
+"sh"
+],
+"Ride": [
+"car"
+],
+"Ride 3": [
+"car"
+],
+"RiME": [
+"av",
+"puz"
+],
+"Riot": [
+"est"
+],
+"Rise of the Tomb Raider: 20 Year Celebration": [
+"ac",
+"av"
+],
+"Risen 3: Titan Lords – Enhanced Edition": [
+"rpg"
+],
+"Road Redemption": [
+"car",
+"ac"
+],
+"Rock Boshers DX: Director's Cut": [
+"puz"
+],
+"Rock of Ages 3": [
+"est"
+],
+"Romance of the Three Kingdoms XIV": [
+"est"
+],
+"Root Letter": [
+"av"
+],
+"RWBY Arrowfell": [
+"pla",
+"ac"
+],
+"Saints Row": [
+"ac",
+"ma",
+"sh"
+],
+"Saints Row IV: Re-Elected & Gat Out of Hell": [
+"ac",
+"ma",
+"sh"
+],
+"Sakura Wars": [
+"rpg",
+"ac"
+],
+"Salt and Sanctuary": [
+"rpg",
+"pla"
+],
+"Samurai Jack: Battle Through Time": [
+"ac"
+],
+"Samurai Shodown": [
+"lu"
+],
+"Samurai Warriors 5": [
+"ac"
+],
+"Samurai Warriors: Spirit of Sanada": [
+"ac"
+],
+"Sayonara Wild Hearts": [
+"mus"
+],
+"Scott Pilgrim vs. The World: The Game – Complete Edition": [
+"ac"
+],
+"Scribblenauts Mega Pack": [
+"puz",
+"fam"
+],
+"SD Gundam G Generation Cross Rays Premium G Sound Edition": [
+"est"
+],
+"Sea of Stars": [
+"rpg"
+],
+"Secret of Mana": [
+"rpg"
+],
+"The Secret Order: Shadow Breach": [
+"av",
+"puz"
+],
+"Sega Classics Collection": [
+"fam"
+],
+"Senran Kagura Peach Beach Splash": [
+"sh"
+],
+"Serious Sam Collection": [
+"sh"
+],
+"Session: Skate Sim Year One Complete Edition": [
+"dep",
+"sim"
+],
+"Seven: Enhanced Edition": [
+"rpg",
+"ac"
+],
+"The Sexy Brutale": [
+"puz",
+"av"
+],
+"Shadow of the Beast": [
+"ac"
+],
+"Shadow of the Colossus": [
+"av",
+"ac"
+],
+"Shadow Tactics": [
+"est"
+],
+"Shadow Warrior": [
+"sh"
+],
+"Shadows Awakening": [
+"rpg",
+"ac"
+],
+"Shantae and the Seven Sirens": [
+"pla"
+],
+"Shenmue III": [
+"av",
+"ac"
+],
+"Sherlock Holmes Chapter One Deluxe Edition": [
+"av",
+"puz",
+"ma"
+],
+"Sherlock Holmes: Crimes and Punishments": [
+"av",
+"puz"
+],
+"Sherlock Holmes: The Devil's Daughter": [
+"av",
+"puz"
+],
+"Shin Megami Tensei III: Nocturne HD Remaster": [
+"rpg"
+],
+"Sid Meier's Civilization VI": [
+"est"
+],
+"Silver Chains": [
+"te"
+],
+"Sinner: Sacrifice for Redemption": [
+"ac"
+],
+"Skelattack": [
+"pla"
+],
+"Skylanders Imaginators": [
+"pla",
+"fam"
+],
+"Skylar & Plux: Adventure on Clover Island": [
+"pla",
+"fam"
+],
+"Slain": [
+"pla",
+"ac"
+],
+"Slaps And Beans": [
+"ac"
+],
+"Slay the Spire": [
+"est"
+],
+"Sleeping Dogs: Definitive Edition": [
+"ac",
+"ma"
+],
+"Slime Rancher": [
+"sim",
+"fam"
+],
+"Sly 2: Band of Thieves": [
+"pla",
+"fam"
+],
+"Sly 3: Honor Among Thieves": [
+"pla",
+"fam"
+],
+"Sly Cooper and the Thievius Raccoonus": [
+"pla",
+"fam"
+],
+"Smurfs Kart": [
+"car",
+"fam"
+],
+"SNES Station": [
+"fam"
+],
+"Sniper Elite 3": [
+"sh"
+],
+"Sniper Elite 4": [
+"sh"
+],
+"Sniper Ghost Warrior 3": [
+"sh",
+"ma"
+],
+"SNK 40th Anniversary Collection": [
+"fam"
+],
+"SOMA": [
+"te",
+"av"
+],
+"Song of Horror": [
+"te"
+],
+"Song of Memories": [
+"av"
+],
+"Sonic Forces": [
+"pla",
+"ac"
+],
+"Sonic Mania": [
+"pla"
+],
+"Sonic Superstars Deluxe Edition": [
+"pla",
+"fam"
+],
+"Soul Hackers 2": [
+"rpg"
+],
+"Soulcalibur VI": [
+"lu"
+],
+"Space Blaze": [
+"sh"
+],
+"Space Channel 5 VR: Kinda Funky News Flash!": [
+"mus"
+],
+"Space Hulk Tactics": [
+"est"
+],
+"Spider-Man: Far From Home VR": [
+"ac"
+],
+"Spirit of the North": [
+"av"
+],
+"SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated": [
+"pla",
+"fam"
+],
+"SpongeBob SquarePants: The Cosmic Shake": [
+"pla",
+"fam"
+],
+"Star Ocean: Integrity and Faithlessness": [
+"rpg"
+],
+"Star Renegades": [
+"est",
+"rpg"
+],
+"Star Wars Jedi Knight II: Jedi Outcast": [
+"sh"
+],
+"Star Wars Jedi Knight: Jedi Academy": [
+"ac"
+],
+"Steins;Gate 0": [
+"av"
+],
+"Steins;Gate Elite": [
+"av"
+],
+"Stranded Deep": [
+"sv",
+"ma"
+],
+"Stranded Sails: Explorers of the Cursed Islands": [
+"sim",
+"av"
+],
+"Strange Brigade": [
+"sh"
+],
+"Stranger Things 3: The Game": [
+"ac"
+],
+"Stray Souls": [
+"te"
+],
+"Street Fighter 30th Anniversary Collection": [
+"lu"
+],
+"Street Fighter V Arcade Edition": [
+"lu"
+],
+"Streets of Rage 4": [
+"ac"
+],
+"Sudden Strike 4": [
+"est"
+],
+"Summer Sports Games": [
+"dep"
+],
+"Super Beat Xonic": [
+"mus"
+],
+"Super GunWorld 2": [
+"sh"
+],
+"Super Mario 64 (port)": [
+"pla",
+"fam"
+],
+"The Surge": [
+"rpg",
+"ac"
+],
+"The Surge 2": [
+"rpg",
+"ac"
+],
+"The Swapper": [
+"pla",
+"puz"
+],
+"Sword Art Online Re: Hollow Fragment": [
+"rpg"
+],
+"Sword Art Online: Alicization Lycoris": [
+"rpg"
+],
+"Sword Art Online: Fatal Bullet": [
+"rpg",
+"sh"
+],
+"Sword Art Online: Hollow Realization": [
+"rpg"
+],
+"Sword Art Online: Lost Song": [
+"rpg"
+],
+"Syberia 3": [
+"av",
+"puz"
+],
+"Table of Tales: The Crooked Crown": [
+"av"
+],
+"Taito Legends 2": [
+"fam"
+],
+"Tales from the Borderlands": [
+"av"
+],
+"Tales of Vesperia Definitive Edition": [
+"rpg"
+],
+"Tales of Zestiria": [
+"rpg"
+],
+"The Talos Principle": [
+"puz"
+],
+"Tamarin": [
+"pla",
+"fam"
+],
+"Taxi Chaos": [
+"car"
+],
+"Tearaway Unfolded": [
+"pla",
+"fam"
+],
+"The Technomancer": [
+"rpg",
+"ac"
+],
+"Teenage Mutant Ninja Turtles: Shredder's Revenge": [
+"ac"
+],
+"Teenage Mutant Ninja Turtles: Splintered Fate": [
+"ac"
+],
+"Tennis World Tour": [
+"dep"
+],
+"Terminator Resistance": [
+"sh"
+],
+"Tetris Effect": [
+"puz",
+"mus"
+],
+"Thief": [
+"ac",
+"av"
+],
+"Thief Simulator": [
+"sim"
+],
+"This Is the Police": [
+"est"
+],
+"This War of Mine: The Little Ones": [
+"sv",
+"est"
+],
+"Those Who Remain": [
+"te"
+],
+"Thronebreaker: The Witcher Tales": [
+"rpg",
+"est"
+],
+"Time Carnage": [
+"sh"
+],
+"Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure": [
+"sh",
+"rpg"
+],
+"Tiny Troopers: Joint Ops": [
+"sh",
+"est"
+],
+"Titan Quest": [
+"rpg",
+"ac"
+],
+"Toki": [
+"pla"
+],
+"Tom Clancy's Ghost Recon Wildlands Ultimate Edition": [
+"sh",
+"ma"
+],
+"Tomb Raider Definitive Edition": [
+"ac",
+"av"
+],
+"Tony Hawk's Pro Skater 5": [
+"dep"
+],
+"Toukiden 2": [
+"ac",
+"rpg"
+],
+"Tour de France 2017": [
+"dep"
+],
+"Tour de France 2019": [
+"dep"
+],
+"Tower of Guns Special Edition": [
+"sh"
+],
+"Tower of Time": [
+"rpg",
+"est"
+],
+"TowerFall Ascension": [
+"ac"
+],
+"Train Sim World": [
+"sim"
+],
+"Transformers: Battlegrounds": [
+"est"
+],
+"Transformers: Devastation": [
+"ac"
+],
+"Transformers: Fall of Cybertron": [
+"sh"
+],
+"Transformers: Rise of the Dark Spark": [
+"sh"
+],
+"Transport Giant": [
+"est"
+],
+"Travis Strikes Again: No More Heroes Complete Edition": [
+"ac"
+],
+"Treadnauts": [
+"ac"
+],
+"The Treasures of Montezuma 4": [
+"puz"
+],
+"Tricky Towers": [
+"puz",
+"fam"
+],
+"Trine 3: The Artifacts of Power": [
+"pla",
+"puz"
+],
+"Trine 4: The Nightmare Prince": [
+"pla",
+"puz"
+],
+"Troll and I": [
+"ac",
+"av"
+],
+"Trollhunters: Defenders of Arcadia": [
+"ac",
+"fam"
+],
+"Tron RUN/r": [
+"car"
+],
+"Tropico 5": [
+"est",
+"sim"
+],
+"TT Isle of Man: Ride on the Edge": [
+"car"
+],
+"TT Isle of Man: Ride on the Edge 2": [
+"car"
+],
+"Turma da Mônica: O Resgate": [
+"pla",
+"fam"
+],
+"Twelve Minutes": [
+"av",
+"puz"
+],
+"Two Point Hospital": [
+"sim"
+],
+"Ultimate Marvel vs. Capcom 3": [
+"lu"
+],
+"Ultratron": [
+"sh"
+],
+"Umbrella Corps": [
+"sh"
+],
+"Unbox Newbie's Adventure": [
+"pla",
+"puz"
+],
+"Uncharted 4: A Thief's End": [
+"ac",
+"av"
+],
+"Uncharted: The Lost Legacy": [
+"ac",
+"av"
+],
+"Uncharted: The Nathan Drake Collection": [
+"ac",
+"av"
+],
+"Underworld Ascendant": [
+"rpg"
+],
+"Unearthing Mars": [
+"av"
+],
+"Unepic": [
+"pla",
+"rpg"
+],
+"Unmechanical Extended": [
+"puz"
+],
+"Unruly Heroes": [
+"pla",
+"ac"
+],
+"Untitled Goose Game": [
+"puz",
+"fam"
+],
+"Valentino Rossi: The Game": [
+"car"
+],
+"Valkyria Chronicles": [
+"est",
+"rpg"
+],
+"Valkyria Revolution": [
+"rpg"
+],
+"Valley": [
+"av",
+"pla"
+],
+"Vampyr": [
+"rpg",
+"ac"
+],
+"Vanquish": [
+"sh"
+],
+"Victor Vran": [
+"rpg",
+"ac"
+],
+"Vikings: Wolves of Midgard": [
+"rpg",
+"ac"
+],
+"VirZOOM Arcade": [
+"dep"
+],
+"Void Bastards": [
+"sh"
+],
+"The Walking Dead Onslaught": [
+"ac"
+],
+"The Walking Dead: The Telltale Definitive Series": [
+"av"
+],
+"War Tech Fighters": [
+"sh"
+],
+"Warhammer 40,000: Mechanicus": [
+"est"
+],
+"Warhammer: Chaosbane": [
+"rpg",
+"ac"
+],
+"Warriors All-Stars": [
+"ac"
+],
+"Warriors Orochi 4": [
+"ac"
+],
+"Watch Dogs 2 Gold Edition": [
+"ac",
+"ma"
+],
+"We Happy Few Uncle Jack Live VR": [
+"sh"
+],
+"West of Dead": [
+"sh"
+],
+"West of Dead: Path of the Crow": [
+"sh"
+],
+"Windbound": [
+"sv",
+"av"
+],
+"Windlands": [
+"av"
+],
+"Winter Sports Games": [
+"dep"
+],
+"The Witch and the Hundred Knight: Revival Edition": [
+"rpg"
+],
+"The Witness": [
+"puz"
+],
+"Wizard of Legend": [
+"ac",
+"rpg"
+],
+"Wolcen: Lords of Mayhem": [
+"rpg",
+"ac"
+],
+"The Wolf Among Us": [
+"av"
+],
+"Wonder Boy: The Dragon's Trap": [
+"pla"
+],
+"The Wonderful 101 Remastered": [
+"ac"
+],
+"World Of Final Fantasy": [
+"rpg"
+],
+"Worms Battlegrounds": [
+"est"
+],
+"Worms W.M.D": [
+"est"
+],
+"WRC 10 FIA World Rally Championship": [
+"car"
+],
+"WRC 7 FIA World Rally Championship": [
+"car"
+],
+"WRC Generations": [
+"car"
+],
+"WWE 2K Battlegrounds": [
+"lu",
+"dep"
+],
+"WWE 2K18": [
+"lu",
+"dep"
+],
+"WWE 2K20": [
+"lu",
+"dep"
+],
+"XCOM 2": [
+"est"
+],
+"Yaga": [
+"rpg",
+"ac"
+],
+"Yakuza 5": [
+"ac",
+"rpg"
+],
+"Yakuza 6 The Song of Life": [
+"ac",
+"rpg"
+],
+"Yakuza: Like a Dragon": [
+"rpg"
+],
+"Yesterday Origins": [
+"av",
+"puz"
+],
+"Yoku's Island Express": [
+"pla",
+"av"
+],
+"Yooka-Laylee": [
+"pla",
+"fam"
+],
+"Your Toy": [
+"fam"
+],
+"Ys Origin": [
+"rpg",
+"ac"
+],
+"Ys VIII: Lacrimosa of Dana": [
+"rpg",
+"ac"
+],
+"Ys: Memories of Celceta": [
+"rpg",
+"ac"
+],
+"Zen Pinball 2": [
+"fam"
+],
+"Zenith": [
+"ac",
+"rpg"
+],
+"Zombie Vikings": [
+"ac"
+],
+"Zone of the Enders: The 2nd Runner – MARS": [
+"ac"
+],
+"Ōkami HD": [
+"ac",
+"av"
+]
+}
