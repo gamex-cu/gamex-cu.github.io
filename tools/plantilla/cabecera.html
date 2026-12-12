@@ -306,6 +306,9 @@ footer h4{font-family:var(--display);font-size:.85rem;letter-spacing:.16em;text-
 li .gn{min-width:0}
 section{scroll-margin-top:215px}
 .fchips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.gensel{display:flex;align-items:center;gap:8px;margin:0 0 8px}.gensel label{font:600 .85rem var(--display);color:var(--mut,#9aa3b8);white-space:nowrap}
+.gensel select{flex:1;min-width:0;max-width:320px;font:600 .9rem var(--display);padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer;appearance:auto}
+.gensel select.on{border-color:var(--ac,#3d7bff);box-shadow:0 0 0 2px color-mix(in srgb,var(--ac,#3d7bff) 35%,transparent)}
 .fchips::-webkit-scrollbar{display:none}
 .fchip{flex:0 0 auto;font:600 .85rem var(--display);padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer;white-space:nowrap}
 .fchip small{font-family:var(--body);font-weight:500;opacity:.7;font-variant-numeric:tabular-nums}
@@ -490,6 +493,7 @@ mark{background:var(--hot);color:#1a1200;border-radius:2px;padding:0 1px}
   <p class="vnote" id="vnote" hidden></p>
   <div class="marq" id="marq" hidden></div>
   <div class="search"><input id="q" type="search" placeholder="Buscar juego… (ej. FIFA, Resident, Lego)" autocomplete="off" aria-label="Buscar juego"><span id="count"></span></div>
+  <div class="gensel" id="genw" hidden><label for="gen">🎮 Tipo de juego</label><select id="gen" aria-label="Tipo de juego"></select></div>
   <div class="fchips" id="filt" role="group" aria-label="Filtrar" hidden></div>
   <nav class="letters" id="letters" aria-label="Ir a la letra"></nav>
 </div></div>

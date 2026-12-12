@@ -20,6 +20,8 @@ const linkOf=g=>{const v=LINKS[g.k];if(!v)return null;return v.startsWith('http'
 const NOTES=__NOTES__;
 const SERIES=new Set(__SERIES__);
 const ONLINE=new Set(__ONLINE__);
+// géneros de cada juego (tipo de juego): no salen en el nombre, solo para el menú "Tipo de juego"
+const GEN=__GEN__;const GENL={sh:'🔫 Shooter (disparos)',ac:'⚔️ Acción / tercera persona',ma:'🗺️ Mundo abierto',rpg:'🧙 RPG / rol',av:'🧭 Aventura',te:'👻 Terror',dep:'⚽ Deportes',car:'🏎️ Carreras',lu:'🥊 Lucha',est:'♟️ Estrategia',pla:'🍄 Plataformas',sim:'🚜 Simulación',puz:'🧩 Puzles',sv:'🏕️ Supervivencia',fam:'👨‍👩‍👧 Familia / niños',mus:'🎵 Música / ritmo'};let genSel='';
 const X360=new Set(__X360__),XOG=new Set(__XOG__);
 const VR=new Set(__VR__),VRO=new Set(__VRO__);
 const NUEVO_F=__NUEVO__,_hoy=new Date();_hoy.setHours(0,0,0,0);
@@ -56,6 +58,10 @@ const tagHTML=c=>{const x=CONS[CI[c]];return `<span class="ctag" style="backgrou
 const $=id=>document.getElementById(id);
 const list=$('list'),lettersEl=$('letters'),countEl=$('count');
 let current=null,query='',active=new Set();
+function pintarGen(){const w=$('genw');if(!w)return;const pool=GAMES.filter(g=>(current==='todas'||g.c===current)&&GEN[g.k]);if(!pool.length){w.hidden=true;genSel='';return}
+  const cn={};pool.forEach(g=>GEN[g.k].forEach(x=>cn[x]=(cn[x]||0)+1));
+  $('gen').innerHTML='<option value="">Todos los tipos</option>'+Object.keys(GENL).filter(x=>cn[x]).map(x=>`<option value="${x}"${x===genSel?' selected':''}>${GENL[x]} (${cn[x]})</option>`).join('');
+  if(genSel&&!cn[genSel])genSel='';$('gen').value=genSel;$('gen').classList.toggle('on',!!genSel);w.hidden=false}
 const FIL=[
  {id:'nv',l:'Nuevos',t:k=>NUEVO.has(k),c:'nv',s:NUEVO},
  {id:'sv',l:'Se van pronto',t:k=>SALE.has(k),c:'sv',s:SALE},
@@ -94,7 +100,7 @@ function render(){
   const all=current==='todas';
   const terms=fold(query.trim()),extra=alias[terms];
   const fs=FIL.filter(f=>active.has(f.id));
-  const base=GAMES.filter(g=>(all||g.c===current)&&fs.every(f=>f.t(g.k)));
+  const base=GAMES.filter(g=>(all||g.c===current)&&fs.every(f=>f.t(g.k))&&(!genSel||(GEN[g.k]||[]).includes(genSel)));
   const qn=nrm(terms),qc=qn.replace(/ /g,''),xn=extra?nrm(extra):'';
   let hits=!terms?base:base.filter(g=>{const p=palDe(g.n);return fold(g.n).includes(terms)||(qn&&p.t.includes(qn))||(qc.length>=6&&p.c.includes(qc))||(xn&&p.t.includes(xn))});
   let aprox=false;if(terms&&!hits.length&&qn.length>=3){hits=base.filter(g=>parecido(qn,g.n));aprox=hits.length>0}
@@ -104,10 +110,11 @@ function render(){
   const hl=n=>{if(!terms)return esc(n);const t=fold(n).includes(terms)?terms:extra;const i=fold(n).indexOf(t);return i<0?esc(n):esc(n.slice(0,i))+'<mark>'+esc(n.slice(i,i+t.length))+'</mark>'+esc(n.slice(i+t.length))};
   list.innerHTML=hits.length?ORDER.filter(l=>groups[l]).map(l=>`<section id="l-${l==='#'?'num':l}"><h2>${l}<small>${groups[l].length}</small></h2><ul>${groups[l].map(g=>`<li data-k="${esc(g.k)}">${all?tagHTML(g.c):''}<span class="gn">${hl(g.n)}${badges(g.k)}</span>${linkOf(g)?`<a class="info" href="${linkOf(g)}" target="_blank" rel="noopener" aria-label="Ver ${esc(g.n)} en la tienda" title="Ver en la tienda oficial">i</a>`:''}<button class="add" type="button">+</button></li>`).join('')}</ul></section>`).join(''):`<p class="empty">${terms?`No encontramos “${esc(query)}”.`:'Todavía no hay juegos aquí.'} Escríbenos por WhatsApp al 5344 1089, 5382 7989 o 5293 3943 y te lo conseguimos.</p>`;
   lettersEl.innerHTML=ORDER.map(l=>`<a href="#l-${l==='#'?'num':l}" class="${groups[l]?'':'off'}">${l}</a>`).join('');
-  countEl.textContent=(terms||fs.length)?(aprox?`${hits.length} parecido${hits.length===1?'':'s'}`:`${hits.length} resultado${hits.length===1?'':'s'}`):'';
-  drawFilters();
+  countEl.textContent=(terms||fs.length||genSel)?(aprox?`${hits.length} parecido${hits.length===1?'':'s'}`:`${hits.length} resultado${hits.length===1?'':'s'}`):'';
+  drawFilters();pintarGen();
   sync();
 }
+$('gen').addEventListener('change',()=>{genSel=$('gen').value;render();});
 function route(){
   if(location.hash==='#nuevos'){active=new Set(['nv']);history.replaceState(null,'',location.pathname+location.search+'#todas')}
   // QR de la tienda: abre directo «Quiero una cuenta»
@@ -126,7 +133,7 @@ function route(){
     const vic=$('vic');vic.innerHTML=ICO[c?(ICON_OF[c[0]]||'pad'):'all'];vic.style.setProperty('--ct',c?c[4]:'var(--fg)');
     $('vc').textContent=c&&c[0]==='PlayStation Plus'?`Juegos del mes · ${PSPMES}`:`${(c?countOf(c[0]):GAMES.length).toLocaleString('es')} juegos`;
     const nt=c&&NOTES[c[0]];$('vnote').hidden=!nt;$('vnote').innerHTML=nt||'';$('vnote').classList.toggle('ask',!!c&&c[0]==='Xbox pago');pintarMarq(c&&c[0]);
-    if(was!==current){active.clear();if(h!=='todas'){query='';$('q').value=''}window.scrollTo(0,0)}
+    if(was!==current){active.clear();genSel='';if(h!=='todas'){query='';$('q').value=''}window.scrollTo(0,0)}
     render();
   }else if(h==='catalogos'){
     current=null;$('view').hidden=true;$('home').hidden=true;$('ofer').hidden=true;$('iphone').hidden=true;$('cats').hidden=false;window.scrollTo(0,0);sync();
