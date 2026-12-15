@@ -1,5 +1,5 @@
 GAMEX1
-V	372
+V	373
 F	15 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
@@ -7194,6 +7194,7 @@ J	0	Call of Duty: WWII
 J	0	Car Mechanic Simulator 2021
 J	0	Cars 3: Driven to Win
 J	0	Cobra Kai 2: Dojos Rising
+J	0	Collection 1
 J	2	Control Resonant
 J	0	Crash Bandicoot 4: It's About Time
 J	0	Crash Bandicoot N. Sane Trilogy
