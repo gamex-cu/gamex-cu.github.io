@@ -1,6 +1,6 @@
 GAMEX1
-V	371
-F	12 dic 2026
+V	372
+F	15 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -7301,6 +7301,7 @@ J	0	Monster Hunter World: Iceborne
 J	2	Mortal Kombat 1
 J	2	Mortal Kombat 1 Definitive Edition
 J	0	Mortal Kombat 11 Ultimate
+J	0	Mortal Kombat XL
 J	0	Mortal Shell
 J	0	MotoGP 22
 J	0	Murdered: Soul Suspect
