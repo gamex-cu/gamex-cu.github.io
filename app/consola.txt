@@ -1,6 +1,6 @@
 GAMEX1
-V	373
-F	15 dic 2026
+V	374
+F	16 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -1551,6 +1551,7 @@ J	0	Grand Theft Auto The Trilogy The Definitive Edition
 J	0	Grand Theft Auto V Enhanced
 J	0	Grand Theft Auto V Legacy
 J	0	Grand Theft Auto V Redux
+J	32	Grand Theft Auto VI
 J	0	GRANDIA II
 J	0	Grandia II Anniversary Edition
 J	0	GRAV Reborn
