@@ -1,5 +1,5 @@
 GAMEX1
-V	375
+V	376
 F	16 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
@@ -266,6 +266,7 @@ J	0	Atomfall Complete Edition
 J	0	Atomic Heart Complete Edition
 J	0	Atomic Owl
 J	0	Attack on Titan 2
+J	0	Attack on Titan 3 Deluxe Edition
 J	0	Attack on Titan Wings of Freedom
 J	0	Attentat 1942
 J	0	ATV Drift and Tricks
@@ -1686,6 +1687,7 @@ J	0	Heavy Fire: Afghanistan
 J	0	Heavy Fire: Shattered Spear
 J	0	Heavy Rain
 J	0	Hegemony III: Clash of the Ancients
+J	0	Hela of Mice & Magic
 J	0	Heliborne Winter Complete Edition
 J	0	Helicopter 2015 Natural Disasters
 J	0	Helicopter Flight Simulator
@@ -2794,6 +2796,7 @@ J	0	Pro Gamer Manager 2
 J	0	Prodigy Tactics
 J	0	Professional Farmer 2014 Platinum Edition
 J	0	Professional Farmer: American Dream
+J	0	Professor Layton and the New World of Steam
 J	0	Project 5: Sightseer
 J	0	Project CARS 2 - Spirit of Le Mans
 J	0	Project CARS 3
@@ -5861,6 +5864,7 @@ J	0	Fatal Frame: Maiden of Black Water
 J	0	Fatal Frame: Mask of the Lunar Eclipse
 J	0	FATAL FURY: City of the Wolves
 J	0	Fate/Samurai Remnant
+J	0	Final Fantasy Resonance
 J	0	Final Fantasy Tactics: The Ivalice Chronicles
 J	0	Final Fantasy VII Rebirth
 J	0	Final Fantasy VII Remake Intergrade
@@ -5919,6 +5923,7 @@ J	144	Gran Turismo 7
 J	0	Granblue Fantasy Versus: Rising
 J	0	Granblue Fantasy: Relink
 J	0	Grand Theft Auto III – The Definitive Edition
+J	0	Grand Theft Auto IV Complete Edition
 J	0	Grand Theft Auto V
 J	0	Grand Theft Auto VI
 J	0	Grand Theft Auto: San Andreas – The Definitive Edition
@@ -5932,6 +5937,7 @@ J	0	Greyhill Incident
 J	0	GRID Legends
 J	0	GrimGrimoire OnceMore
 J	0	GRIS
+J	0	Grounded Fully Yoked Edition
 J	0	Guilty Gear Strive
 J	0	GUNDAM BREAKER 4
 J	0	Gungrave G.O.R.E
@@ -5947,6 +5953,7 @@ J	0	Harmony's Odyssey
 J	0	Harvest Days
 J	0	Harvest Moon: The Winds of Anthos
 J	0	Heavenly Bodies
+J	0	Hela of Mice & Magic
 J	0	Hell Is Us
 J	0	Hellblade: Senua's Sacrifice
 J	0	Hellboy Web of Wyrd
@@ -6235,6 +6242,7 @@ J	0	Raiden III x Mikado Maniax
 J	0	Raidou Remastered: The Mystery of the Soulless Army
 J	0	Ratchet & Clank: Rift Apart
 J	0	Rayman 30th Anniversary Edition
+J	0	Rayman Legends Retold
 J	0	Ready or Not
 J	0	Real Farm Premium Edition
 J	0	Reanimal
@@ -6499,6 +6507,7 @@ J	0	Warriors Abyss
 J	0	Way of the Hunter
 J	0	Weird West
 J	0	Welcome to ParadiZe
+J	0	Well Dweller
 J	0	Werewolf: The Apocalypse – Earthblood
 J	0	White Day 2: The Flower That Tells Lies - Complete Edition
 J	0	White Day: A Labyrinth Named School
@@ -6525,6 +6534,7 @@ J	0	Yakuza Kiwami 2
 J	0	Yakuza Kiwami 3 & Dark Ties
 J	0	Yakuza: Like a Dragon Hero Edition
 J	0	Yonder: The Cloud Catcher Chronicles
+J	0	Yooka-Replaylee
 J	0	You Suck At Parking
 J	0	Ys X: Proud Nordics
 J	0	Zorro: The Chronicles
@@ -7712,6 +7722,7 @@ J	0	Crimson Keep
 J	0	Crimson Spires
 J	0	Crimsonland
 J	0	Cris Tales
+J	0	Crisis Core: Final Fantasy VII Reunion
 J	0	Croixleur Sigma
 J	0	CROSSBOW Bloodnight
 J	0	Crosscode
@@ -7909,6 +7920,7 @@ J	0	Dragon Quest I, II & III
 J	0	Dragon Quest II Luminaries of the Legendary Line
 J	0	Dragon Quest III - The Seeds of Salvation
 J	0	Dragon Quest Monsters Terry's Wonderland Retro
+J	0	Dragon Quest Monsters: The Withered World
 J	0	DRAGON QUEST VII Reimagined
 J	0	DRAGON QUEST XI S Echoes of an Elusive Age – Definitive Edition
 J	0	Dragon Sinker
@@ -8677,6 +8689,7 @@ J	0	Mean Greens
 J	0	Mecha Storm
 J	0	Mecho Tales
 J	0	Mechstermination Force
+J	0	Medieval Lords
 J	0	Mega Mall Story
 J	0	Mega Man 11
 J	0	Mega Man Legacy Collection
@@ -8922,6 +8935,7 @@ J	0	No More Heroes 2 Desperate Struggle
 J	0	No More Heroes 3
 J	0	No Thing
 J	0	No Time to Relax
+J	0	Nobody Saves the World
 J	0	Noir Chronicles City of Crime
 J	0	Nongunz Doppelganger Edition
 J	0	NoReload Heroes
@@ -9165,6 +9179,7 @@ J	0	Prinny 2
 J	0	Prinny Presents NIS Classics Volume 1
 J	0	Profane
 J	0	Professional Construction - The Simulation
+J	0	Professor Layton and the New World of Steam
 J	0	Professor Rubiks Brain Fitness
 J	0	Project Highrise Architects Edition
 J	0	Project Nimbus Complete Edition
@@ -9229,6 +9244,7 @@ J	0	Rayman Legends Definitive Edition
 J	0	Razerwire Nanowars
 J	0	Razion EX
 J	0	Re ZERO -Starting Life in Another World- The Prophecy of the Throne
+J	0	Re-Volt
 J	0	ReactorX
 J	0	Real Boxing 2
 J	0	Real Drift Racing
@@ -9395,6 +9411,7 @@ J	0	Shmup Collection
 J	0	Shovel Knight Pocket Dungeon
 J	0	Shovel Knight Treasure Trove
 J	0	Shred 2 Freeride Mountainbiking
+J	0	Shrek 2 Remastered
 J	0	Shu
 J	0	Sid Meier's Civilization VI
 J	0	Sid Meiers Civilization VII
@@ -9862,6 +9879,7 @@ J	0	The Wardrobe Even Better Edition
 J	0	The Way Remastered
 J	0	The Wild at Heart
 J	0	The Witcher 3 Wild Hunt
+J	0	The Wolf Among Us Remastered
 J	0	The Wonderful 101 Remastered
 J	0	The World Ends with You Final Remix
 J	0	Thea 2 The Shattering
