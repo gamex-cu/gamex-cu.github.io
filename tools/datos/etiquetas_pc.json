@@ -1,27 +1,26 @@
 {
- "port": [
-  "ASTRO BOT",
-  "Black",
-  "Bloodborne",
-  "Crash Team Racing Nitro-Fueled",
-  "Driveclub",
-  "Forza Horizon 2",
-  "God of War III Remastered",
-  "God of War Sons of Sparta",
-  "inFAMOUS Second Son",
-  "Killzone Shadow Fall",
-  "MediEvil",
-  "The Order: 1886",
-  "Uncharted: The Nathan Drake Collection",
-  "God of War II HD",
-  "Midnight Club: Los Angeles Complete Edition",
-  "Mario Kart 8 Deluxe",
-  "The Legend of Zelda Breath of the Wild"
- ],
- "hypervisor": [
-  "Ace Combat 8: Wings of Theve Deluxe Edition",
-  "Final Fantasy Resonance",
-  "Star Wars: Galactic Racer",
-  "Crimson Desert Enhanced + All DLC"
- ]
+  "port": [
+    "ASTRO BOT",
+    "Black",
+    "Bloodborne",
+    "Crash Team Racing Nitro-Fueled",
+    "Driveclub",
+    "Forza Horizon 2",
+    "God of War III Remastered",
+    "God of War Sons of Sparta",
+    "inFAMOUS Second Son",
+    "Killzone Shadow Fall",
+    "MediEvil",
+    "The Order: 1886",
+    "Uncharted: The Nathan Drake Collection",
+    "God of War II HD",
+    "Midnight Club: Los Angeles Complete Edition",
+    "Mario Kart 8 Deluxe",
+    "The Legend of Zelda Breath of the Wild"
+  ],
+  "hypervisor": [
+    "Final Fantasy Resonance",
+    "Star Wars: Galactic Racer",
+    "Crimson Desert Enhanced + All DLC"
+  ]
 }
