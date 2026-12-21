@@ -1,6 +1,6 @@
 GAMEX1
-V	378
-F	16 dic 2026
+V	379
+F	21 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -6544,7 +6544,6 @@ J	0	Dragon Ball Xenoverse 2 (PS4 y PS5)
 J	0	Tony Hawk’s Pro Skater 3+4 (PS4 y PS5)
 C	Xbox Game Pass	Xbox Game Pass	107c10	7fdc7f
 J	1	33 Immortals
-J	0	A Game About Digging A Hole
 J	2	A Game About Digging A Hole Together
 J	0	A Way Out
 J	2	Abiotic Factor
@@ -6643,7 +6642,6 @@ J	2	Chained Beasts
 J	0	Child of Light
 J	1	Chivalry 2
 J	0	Cities: Skylines
-J	0	Clone Drone in the Danger Zone
 J	0	CloverPit
 J	128	Conker: Live and Reloaded
 J	0	Construction Simulator
@@ -6692,6 +6690,7 @@ J	0	Dishonored: Death of the Outsider
 J	0	Disney Dreamlight Valley
 J	0	Disneyland Adventures
 J	2	Dodo Duckie
+J	0	Doki Doki Literature Club Plus!
 J	2	Dome Keeper
 J	0	DOOM
 J	0	DOOM + DOOM II
@@ -6756,7 +6755,6 @@ J	2	Firefighting Simulator: Ignite
 J	2	FixForce
 J	2	Football Manager 27 Console
 J	1	For Honor
-J	0	For The King II
 J	3	Forever Ago
 J	1	Fortnite
 J	0	Forza Horizon 5
@@ -6847,7 +6845,6 @@ J	0	LIMBO
 J	0	Little Kitty, Big City
 J	2	Little Nightmares Enhanced Edition
 J	0	Lost in Random
-J	2	Lost Records: Bloom & Rage
 J	2	Luna Abyss
 J	2	Mad King Redemption
 J	0	Madden NFL 25
@@ -6878,7 +6875,6 @@ J	0	Mirror's Edge Catalyst
 J	3	Mistfall Hunter
 J	2	Mixtape
 J	0	Monopoly Madness
-J	0	Monster Sanctuary
 J	2	Monster Train 2
 J	2	Monsters are Coming!
 J	2	Moonlighter 2: The Endless Vault
@@ -7026,7 +7022,6 @@ J	0	Super Mega Baseball 3
 J	0	Super Mega Baseball 4
 J	0	SUPERHOT: MIND CONTROL DELETE
 J	2	Supermarket Simulator
-J	0	Symphonia 𝄞
 J	2	Tales of Kenzera: ZAU
 J	0	Tamashika
 J	0	TANUKI: Pon's Summer

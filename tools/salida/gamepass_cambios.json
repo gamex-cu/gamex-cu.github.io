@@ -1,17 +1,11 @@
 {
- "fecha": "2026-12-12",
- "total": 611,
- "antes": 605,
+ "fecha": "2026-12-21",
+ "total": 606,
+ "antes": 611,
  "entraron": [
-  "BioShock 2: Legacy Edition",
-  "BioShock Infinite: Legacy Edition",
-  "BioShock: Legacy Edition",
-  "The Grinch 2: Saving Christmas",
-  "The Precinct",
-  "Schedule I (Game Preview)"
+  "Doki Doki Literature Club Plus!"
  ],
- "salieron": [],
- "saliendo": [
+ "salieron": [
   "Clone Drone in the Danger Zone",
   "For The King II",
   "A Game About Digging A Hole",
@@ -19,6 +13,16 @@
   "Monster Sanctuary",
   "Symphonia 𝄞"
  ],
+ "saliendo": [
+  "Arkheron (Game Preview)",
+  "Brews & Bastards",
+  "Final Fantasy",
+  "House Flipper",
+  "Legend of Mana",
+  "Nickelodeon All-Star Brawl 2",
+  "TRIALS of MANA",
+  "Visions of Mana"
+ ],
  "revisar": [],
- "saliendo_cambio": false
+ "saliendo_cambio": true
 }
