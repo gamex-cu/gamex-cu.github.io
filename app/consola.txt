@@ -1,5 +1,5 @@
 GAMEX1
-V	379
+V	383
 F	21 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
@@ -7149,6 +7149,25 @@ J	0	Zombie Army 4: Dead War
 J	0	Zoo Tycoon: Ultimate Animal Collection
 J	4	Zuma
 J	4	Zuma's Revenge!
+C	GameX Collection	GameX Collection	1db954	06210f
+J	0	Armored Core VI: Fires of Rubicon
+J	0	Call of Duty: Ghosts
+J	0	Dark Souls II: Scholar of the First Sin
+J	0	Dark Souls III
+J	0	Devil May Cry 5
+J	0	Devil May Cry HD Collection
+J	0	Dynasty Warriors 8: Empires
+J	0	Elden Ring
+J	0	Elden Ring Nightreign
+J	0	Forza Motorsport 6
+J	0	Middle-earth: Shadow of War Definitive Edition
+J	0	Mortal Kombat XL
+J	0	Red Dead Redemption II
+J	0	Resident Evil 7: Biohazard Gold Edition
+J	0	Resident Evil Origins Collection
+J	0	Resident Evil Revelations
+J	0	Tomb Raider: Definitive Edition
+J	0	WWE 2K23
 C	Xbox pago	Xbox pago	0e5c0e	a8e6a8
 J	2	007 First Light
 J	0	A Plague Tale: Innocence

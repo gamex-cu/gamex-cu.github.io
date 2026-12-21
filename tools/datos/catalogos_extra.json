@@ -6,5 +6,13 @@
   "desbloqueo": false,
   "riesgo": true,
   "nota": "Emulación EXPERIMENTAL de Nintendo Switch 2. Los juegos pueden tener fallos, cierres o bajo rendimiento, y no funcionan igual en todos los equipos. Su uso es bajo riesgo del cliente: GameX no garantiza su funcionamiento."
+ },
+ {
+  "n": "GameX Collection",
+  "color": "#1db954",
+  "texto": "#06210f",
+  "desbloqueo": false,
+  "riesgo": false,
+  "nota": "🥷 Más allá de Game Pass. Con tu relleno de Game Pass Ultimate Offline eliges un título de esta colección sin costo adicional, y puedes agregar los que quieras.\n✅ Se juegan sin conexión a Internet · ✅ Ediciones especiales con contenido adicional · ✅ Las colecciones completas cuentan como una sola elección · ✅ Catálogo que irá creciendo.\nPregunta por WhatsApp y reserva tu instalación."
  }
 ]
