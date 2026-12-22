@@ -1,6 +1,6 @@
 GAMEX1
-V	385
-F	21 dic 2026
+V	386
+F	22 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -7384,6 +7384,7 @@ J	0	Team Sonic Racing
 J	0	Tekken 7 Definitive Edition
 J	2	The Blood of Dawnwalker
 J	0	The Callisto Protocol
+J	0	The Dark Pictures Anthology: House of Ashes
 J	0	The Dark Pictures Anthology: Little Hope
 J	0	The Dark Pictures Anthology: The Devil in Me
 J	0	The LEGO Movie 2 Videogame
