@@ -1,6 +1,6 @@
 GAMEX1
-V	386
-F	22 dic 2026
+V	387
+F	23 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -10270,6 +10270,7 @@ J	0	Drop Dead: The Cabin
 J	0	Drums Rock
 J	0	Dungeons Of Eternity
 J	0	Electrician Simulator VR
+J	0	Eleven Table Tennis
 J	0	Ember Souls
 J	0	Epic Roller Coasters
 J	0	Epyka
@@ -10308,11 +10309,13 @@ J	0	Guardian of Realms
 J	0	Guided Meditation VR
 J	0	Gun World VR
 J	0	HALLO EINSTEIN
+J	0	HARD BULLET
 J	0	Hello Neighbor: Search and Rescue
 J	0	Hellsweeper VR
 J	0	Heroes of Flatlandia VR
 J	128	HITMAN 3 VR: Reloaded
 J	0	Home Invasion
+J	0	Home Sports
 J	0	Homeworld: Vast Reaches
 J	0	Horror Hospital: The Escape Game
 J	0	Horror Nights Story
@@ -10345,6 +10348,7 @@ J	0	LEGO Bricktales
 J	0	LES MILLS XR DANCE
 J	0	Lies Beneath
 J	0	LIMINAL
+J	0	Little Nightmares VR: Altered Echoes
 J	0	Lucky Fish Bread
 J	0	Lucky's Tale
 J	0	MADiSON
@@ -10390,6 +10394,7 @@ J	0	Racket Pinball
 J	0	Ramcastle
 J	0	Reach
 J	0	Real VR Fishing
+J	0	RealmCraft
 J	0	Red Matter
 J	0	Red Matter 2
 J	128	Resident Evil 4
@@ -10460,6 +10465,7 @@ J	0	Ultrawings 2
 J	0	Undead Citadel
 J	0	UNDERDOGS
 J	0	Unplugged: Air Guitar
+J	0	Vacation Simulator
 J	0	Vader Immortal: Episode I
 J	0	Vader Immortal: Episode II
 J	0	Vader Immortal: Episode III

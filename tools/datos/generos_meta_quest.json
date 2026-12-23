@@ -919,5 +919,30 @@
 ],
 "ZOMBIE ELEVATOR": [
 "te"
+],
+"Eleven Table Tennis": [
+"dep",
+"sim"
+],
+"HARD BULLET": [
+"sh",
+"ac"
+],
+"Home Sports": [
+"dep",
+"fam"
+],
+"Little Nightmares VR: Altered Echoes": [
+"te",
+"pla",
+"puz"
+],
+"RealmCraft": [
+"sv",
+"sim"
+],
+"Vacation Simulator": [
+"sim",
+"fam"
 ]
 }
