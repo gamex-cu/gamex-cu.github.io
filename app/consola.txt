@@ -1,6 +1,6 @@
 GAMEX1
-V	390
-F	23 dic 2026
+V	391
+F	30 dic 2026
 M	Diciembre 2026
 C	PC	PC	e07a10	ffc27d
 J	0	#KILLALLZOMBIES
@@ -5581,6 +5581,7 @@ J	8	Alien: Rogue Incursion Evolved Edition
 J	0	Alien: Rogue Incursion Part One - Evolved Edition
 J	0	Aliens: Dark Descent
 J	0	Aliens: Fireteam Elite
+J	0	Aliens: Fireteam Elite 2
 J	0	Alone in the Dark
 J	0	Among Us
 J	0	Anger Foot
@@ -5645,6 +5646,7 @@ J	0	Banishers: Ghosts of New Eden
 J	0	Barbie Project Friendship
 J	0	Bassmaster Fishing 2022
 J	0	Battlefield 6
+J	0	BeamNG.drive
 J	0	Beast of Reincarnation Digital Deluxe Edition
 J	8	Beat Saber
 J	0	Bendy and the Dark Revival
@@ -5686,9 +5688,11 @@ J	0	Bugsnax
 J	0	Bum Simulator
 J	0	Burnhouse Lane
 J	0	Bye Sweet Carole
+J	0	Cairn
 J	0	Call of Duty: Black Ops
 J	0	Call of Duty: Black Ops Cold War
 J	0	Call of Duty: Black Ops II
+J	0	Call of Duty: Modern Warfare 4
 J	0	Call of Duty: Modern Warfare II
 J	0	Call of Duty: Modern Warfare III
 J	0	Call of Duty: Vanguard
@@ -5835,6 +5839,7 @@ J	0	Electronics Puzzle Lab
 J	0	Elex 2
 J	0	Empire of the Ants
 J	0	Enchanted Portals
+J	0	End of Abyss
 J	0	Endless Dungeon
 J	0	Endling - Extinction is Forever
 J	0	Enotria: The Last Song Deluxe Edition
@@ -5897,6 +5902,7 @@ J	0	Garfield Kart 2 - All You Can Drift
 J	0	Garten of Banban
 J	0	Garten of Banban II
 J	0	Gear Club Unlimited 2 Ultimate Edition
+J	0	Gear.Club Unlimited 3
 J	0	Gears of War: Reloaded
 J	0	Gex Trilogy
 J	0	Ghost Master Resurrection
@@ -6211,6 +6217,7 @@ J	0	PAW Patrol: Grand Prix
 J	0	Persona 3 Reload
 J	0	Persona 5 Royal
 J	0	Personality and Psychology Premium
+J	0	Phantom Blade Zero
 J	0	Phasmophobia
 J	0	Pinball FX
 J	8	Pistol Whip
@@ -6445,6 +6452,7 @@ J	8	The Walking Dead: Saints & Sinners
 J	8	The Walking Dead: Saints & Sinners – Chapter 2: Retribution
 J	0	The Walking Dead: Streets of Survival
 J	0	The Witcher 3: Wild Hunt – Complete Edition
+J	0	This War of Mine: Final Cut
 J	0	Thymesia
 J	0	Tiebreak: Official Game of the ATP and WTA – Ace Edition
 J	0	Tintin Reporter: Cigars of the Pharaoh
